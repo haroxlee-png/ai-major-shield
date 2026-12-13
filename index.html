@@ -4,15 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#060F1A">
-<meta name="description" content="신분별 8문항으로 진단하는 전공·커리어 AI 방어력 리포트. 댈러스 연방준비은행 WP2642와 한국경제인협회 데이터 기반">
+<meta name="description" content="내 상황을 고르면 8문항으로 진단하는 전공·진로 AI 방어력 진단서. 댈러스 연방준비은행 연구보고서와 한국경제인협회 조사 기반">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="바다정원">
-<meta property="og:title" content="전공·커리어 AI 방어력 테스트">
-<meta property="og:description" content="학생·취준생·직장인·전문가 — 신분을 고르면 8문항이 시작됩니다. 댈러스 연은 WP2642 · 한국경제인협회 조사 기반">
+<meta property="og:title" content="전공·진로 AI 방어력 테스트">
+<meta property="og:description" content="학생·취준생·직장인·전문가 — 지금 내 상황을 고르면 8문항이 시작됩니다. 댈러스 연방준비은행 연구보고서 · 한국경제인협회 조사 기반">
 <meta property="og:image" content="https://haroxlee-png.github.io/ai-major-shield/og-cover.png">
 <meta property="og:url" content="https://haroxlee-png.github.io/ai-major-shield/">
 <meta name="twitter:card" content="summary_large_image">
-<title>전공·커리어 AI 방어력 테스트 | 바다정원</title>
+<title>전공·진로 AI 방어력 테스트 | 바다정원</title>
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" type="image/svg+xml" href="./icon.svg">
 <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
@@ -110,6 +110,15 @@
     text-transform:uppercase;white-space:nowrap;
   }
   .intro-top .yr{font-family:var(--mono);font-size:9px;letter-spacing:.2em;color:rgba(198,166,103,.55)}
+  .share-mini{
+    display:inline-flex;align-items:center;gap:6px;cursor:pointer;
+    padding:7px 11px;border-radius:3px;
+    border:1px solid rgba(198,166,103,.42);background:rgba(198,166,103,.08);
+    color:var(--gold-lt);font-size:11.5px;font-weight:600;letter-spacing:-.01em;
+    transition:background .18s ease,transform .12s ease;
+  }
+  .share-mini:active{transform:scale(.97);background:rgba(198,166,103,.2)}
+  .share-mini .arw{font-family:var(--mono);font-size:10.5px;opacity:.8}
 
   .intro-head{text-align:center;display:flex;flex-direction:column;align-items:center}
   .seal{position:relative;width:84px;height:84px;margin:4px auto 14px}
@@ -135,12 +144,12 @@
     color:rgba(198,166,103,.85);margin:0 0 10px;
   }
   h1.title{
-    margin:0;font-size:clamp(24px,6.8vw,28px);line-height:1.3;font-weight:700;
-    letter-spacing:-.035em;color:#FBF8F1;
+    margin:0;font-size:clamp(26px,7.4vw,31px);line-height:1.28;font-weight:800;
+    letter-spacing:-.045em;color:#FCFAF3;
   }
   h1.title em{font-style:normal;color:var(--gold-lt)}
   .lede{
-    margin:10px 0 0;max-width:20em;font-size:12px;line-height:1.6;color:var(--ivory-2);
+    margin:12px 0 0;max-width:20em;font-size:13px;line-height:1.62;color:var(--ivory-2);
     font-weight:400;word-break:keep-all;
   }
 
@@ -152,18 +161,18 @@
   }
   .gate-label::after{content:"";flex:1;height:1px;background:rgba(246,242,233,.08)}
   .gate-card{
-    display:flex;align-items:center;gap:12px;width:100%;text-align:left;
-    padding:17px 14px;border-radius:3px;cursor:pointer;
+    display:flex;align-items:center;gap:13px;width:100%;text-align:left;
+    padding:19px 16px;border-radius:5px;cursor:pointer;
     background:rgba(255,253,247,.045);
     border:1px solid rgba(246,242,233,.1);
     transition:background .18s ease,border-color .18s ease,transform .12s ease;
   }
   .gate-card:active{transform:scale(.99);border-color:rgba(198,166,103,.7);background:rgba(198,166,103,.13)}
-  .gate-no{font-family:var(--serif);font-size:12px;color:rgba(198,166,103,.8);flex:0 0 auto;width:16px}
-  .gate-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
-  .gate-txt b{font-size:14.5px;font-weight:700;letter-spacing:-.02em;color:#FBF8F1;word-break:keep-all}
-  .gate-txt i{font-style:normal;font-size:10.5px;letter-spacing:.01em;color:rgba(246,242,233,.42);word-break:keep-all}
-  .gate-arw{font-family:var(--mono);font-size:12px;color:rgba(198,166,103,.55);flex:0 0 auto}
+  .gate-no{font-family:var(--serif);font-size:13px;color:rgba(198,166,103,.8);flex:0 0 auto;width:18px}
+  .gate-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+  .gate-txt b{font-size:16.5px;font-weight:700;letter-spacing:-.03em;color:#FCFAF3;word-break:keep-all}
+  .gate-txt i{font-style:normal;font-size:12px;letter-spacing:.01em;color:rgba(246,242,233,.5);word-break:keep-all}
+  .gate-arw{font-family:var(--mono);font-size:13px;color:rgba(198,166,103,.6);flex:0 0 auto}
 
   .intro-foot{display:flex;align-items:center;justify-content:space-between;gap:8px}
   .creator{font-family:var(--mono);font-size:8px;letter-spacing:.18em;color:rgba(246,242,233,.4);text-transform:uppercase}
@@ -173,229 +182,302 @@
   /* ---------- quiz ---------- */
   .quiz-wrap{
     min-height:100%;display:flex;flex-direction:column;
-    padding:calc(14px + env(safe-area-inset-top)) 20px calc(16px + env(safe-area-inset-bottom));
+    padding:calc(16px + env(safe-area-inset-top)) 22px calc(18px + env(safe-area-inset-bottom));
   }
-  .quiz-top{display:flex;align-items:center;gap:11px;margin-bottom:20px}
+  .quiz-top{display:flex;align-items:center;gap:11px;margin-bottom:26px}
   .back{
-    width:29px;height:29px;flex:0 0 auto;border:1px solid rgba(246,242,233,.14);background:transparent;
+    width:34px;height:34px;flex:0 0 auto;border:1px solid rgba(246,242,233,.16);background:transparent;
     border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;
-    font-size:14px;line-height:1;color:rgba(246,242,233,.7);padding:0 0 1px;
+    font-size:17px;line-height:1;color:rgba(246,242,233,.75);padding:0 0 1px;
   }
   .back:active{background:rgba(255,253,247,.08)}
-  .steps{display:flex;gap:3px;flex:1}
-  .steps i{flex:1;height:2px;background:rgba(246,242,233,.13);border-radius:2px;transition:background .3s ease}
+  .steps{display:flex;gap:4px;flex:1}
+  .steps i{flex:1;height:3px;background:rgba(246,242,233,.13);border-radius:2px;transition:background .3s ease}
   .steps i.on{background:linear-gradient(90deg,var(--gold),var(--gold-lt))}
-  .steps i.now{background:rgba(198,166,103,.45)}
-  .step-count{font-family:var(--mono);font-size:9px;letter-spacing:.1em;color:rgba(246,242,233,.4);flex:0 0 auto}
+  .steps i.now{background:rgba(198,166,103,.5)}
+  .step-count{font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:rgba(246,242,233,.45);flex:0 0 auto}
 
   .q-kicker{
-    display:flex;align-items:center;gap:7px;
-    font-family:var(--mono);font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;
-    color:rgba(198,166,103,.8);margin:0 0 9px;
+    display:flex;align-items:center;gap:8px;
+    font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+    color:rgba(198,166,103,.85);margin:0 0 13px;
   }
   .q-kicker .tag{
-    font-family:var(--sans);font-size:9px;letter-spacing:0;text-transform:none;
-    color:rgba(246,242,233,.38);border-left:1px solid rgba(246,242,233,.16);padding-left:7px;
+    font-family:var(--sans);font-size:11.5px;letter-spacing:.02em;text-transform:none;
+    color:rgba(246,242,233,.5);border-left:1px solid rgba(246,242,233,.18);padding-left:9px;
   }
   .q-title{
-    margin:0;font-size:clamp(17.5px,4.9vw,20px);line-height:1.44;font-weight:700;
-    letter-spacing:-.03em;color:#FBF8F1;word-break:keep-all;
+    margin:0;font-size:clamp(23px,6.5vw,26px);line-height:1.34;font-weight:800;
+    letter-spacing:-.04em;color:#FCFAF3;word-break:keep-all;
   }
-  .q-sub{margin:7px 0 0;font-size:11.5px;line-height:1.55;color:rgba(246,242,233,.42);word-break:keep-all}
-  .q-body{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0;padding:2px 0 6px}
-  .options{display:flex;flex-direction:column;gap:9px;margin:20px 0 0}
+  .q-sub{margin:12px 0 0;font-size:13.5px;line-height:1.55;color:rgba(246,242,233,.48);word-break:keep-all}
+  .q-body{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0;padding:6px 0 10px}
+  .options{display:flex;flex-direction:column;gap:12px;margin:26px 0 0}
   .opt{
-    min-height:56px;
-    width:100%;display:flex;align-items:center;gap:11px;text-align:left;
-    padding:13px 14px;border-radius:3px;cursor:pointer;
-    background:rgba(255,253,247,.045);
-    border:1px solid rgba(246,242,233,.1);
-    color:#F4F0E7;font-size:13.5px;line-height:1.42;letter-spacing:-.02em;
+    min-height:66px;
+    width:100%;display:flex;align-items:center;gap:13px;text-align:left;
+    padding:18px 16px;border-radius:5px;cursor:pointer;
+    background:rgba(255,253,247,.05);
+    border:1px solid rgba(246,242,233,.12);
+    color:#F6F2E9;font-size:16px;line-height:1.42;letter-spacing:-.02em;
     transition:background .18s ease,border-color .18s ease,transform .12s ease;
     word-break:keep-all;
   }
   .opt:active{transform:scale(.99)}
-  .opt.pick{border-color:rgba(198,166,103,.8);background:rgba(198,166,103,.14);box-shadow:inset 0 0 0 1px rgba(198,166,103,.2)}
+  .opt.pick{border-color:rgba(198,166,103,.85);background:rgba(198,166,103,.16);box-shadow:inset 0 0 0 1px rgba(198,166,103,.22)}
   .opt-key{
-    flex:0 0 auto;width:22px;height:22px;border-radius:50%;
-    border:1px solid rgba(198,166,103,.32);
-    font-family:var(--mono);font-size:9.5px;letter-spacing:0;
-    color:rgba(198,166,103,.9);
+    flex:0 0 auto;width:28px;height:28px;border-radius:50%;
+    border:1px solid rgba(198,166,103,.4);
+    font-family:var(--mono);font-size:11.5px;letter-spacing:0;
+    color:rgba(198,166,103,.95);
     display:flex;align-items:center;justify-content:center;
+    transition:background .16s ease,color .16s ease;
   }
   .opt.pick .opt-key{background:var(--gold);border-color:var(--gold);color:#101A25}
   .opt-no{
-    flex:0 0 auto;font-family:var(--serif);font-size:12px;color:rgba(198,166,103,.7);
+    flex:0 0 auto;font-family:var(--serif);font-size:14px;color:rgba(198,166,103,.75);
   }
-  .opt-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
-  .opt-txt b{font-weight:400;font-size:13.5px;letter-spacing:-.02em}
-  .opt-txt i{font-style:normal;font-family:var(--mono);font-size:8.5px;letter-spacing:.04em;color:rgba(246,242,233,.35)}
-  .options.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .opt-txt,.opt-text{display:flex;flex-direction:column;gap:3px;min-width:0}
+  .opt-txt b,.opt-text b{font-weight:400;font-size:16px;letter-spacing:-.02em;line-height:1.4}
+  .opt-txt i,.opt-text i{font-style:normal;font-family:var(--mono);font-size:11px;letter-spacing:.03em;color:rgba(246,242,233,.42)}
+  .options.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
   .options.grid .opt{
-    padding:12px 9px 12px 11px;align-items:flex-start;gap:7px;min-height:66px;
-    font-size:12px;line-height:1.35;
+    padding:17px 14px;align-items:flex-start;gap:9px;min-height:96px;
+    font-size:15px;line-height:1.35;
   }
-  .options.grid .opt-no{margin-top:1px}
-  .options.grid .opt-txt b{font-size:11.5px;line-height:1.32;overflow-wrap:anywhere}
+  .options.grid .opt-no{margin-top:2px}
+  .options.grid .opt-txt b,.options.grid .opt-text b{font-size:15px;line-height:1.34;overflow-wrap:anywhere;letter-spacing:-.03em}
+  .options.grid .opt-txt i,.options.grid .opt-text i{font-size:11.5px;margin-top:3px}
   .quiz-foot{
-    margin-top:auto;padding-top:16px;text-align:center;
-    font-size:10px;color:rgba(246,242,233,.3);letter-spacing:.01em;
+    margin-top:auto;padding-top:20px;text-align:center;
+    font-size:11.5px;color:rgba(246,242,233,.34);letter-spacing:.01em;
   }
 
   /* ---------- result ---------- */
-  .result-wrap{padding:calc(14px + env(safe-area-inset-top)) 20px calc(30px + env(safe-area-inset-bottom))}
-  .rep-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding-bottom:11px;border-bottom:1px solid rgba(198,166,103,.22)}
-  .rep-brand{font-family:var(--mono);font-size:8.5px;letter-spacing:.2em;color:rgba(198,166,103,.85);text-transform:uppercase}
-  .rep-no{font-family:var(--mono);font-size:8px;letter-spacing:.1em;color:rgba(246,242,233,.32);white-space:nowrap}
+  .result-wrap{padding:calc(12px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom))}
+  .rep-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding-bottom:8px;border-bottom:1px solid rgba(198,166,103,.22)}
+  .rep-brand{font-family:var(--mono);font-size:9px;letter-spacing:.22em;color:rgba(198,166,103,.9);text-transform:uppercase}
+  .rep-no{font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:rgba(246,242,233,.34);white-space:nowrap}
 
-  .score-card{
-    display:block;margin-top:16px;
-    padding:16px 15px 15px;border-radius:4px;
-    background:linear-gradient(155deg, rgba(255,253,247,.07), rgba(255,253,247,.025));
-    border:1px solid rgba(198,166,103,.24);
-    box-shadow:0 20px 44px -30px rgba(0,0,0,.9);
+  .hero{
     position:relative;overflow:hidden;
+    margin-top:12px;padding:14px 16px 14px;border-radius:8px;
+    background:linear-gradient(158deg, rgba(255,253,247,.085), rgba(255,253,247,.022) 62%);
+    border:1px solid rgba(198,166,103,.28);
+    box-shadow:0 26px 60px -38px rgba(0,0,0,.95);
   }
-  .score-card::after{
-    content:"";position:absolute;right:-40px;top:-40px;width:130px;height:130px;border-radius:50%;
-    background:radial-gradient(circle, rgba(46,158,126,.16), transparent 70%);
+  .hero::after{
+    content:"";position:absolute;right:-70px;top:-80px;width:220px;height:220px;border-radius:50%;
+    background:radial-gradient(circle, rgba(46,158,126,.22), transparent 68%);pointer-events:none;
   }
-  .gauge{position:relative;width:96px;height:96px;flex:0 0 auto}
-  .gauge svg{width:100%;height:100%;display:block;transform:rotate(-90deg)}
-  .gauge-track{fill:none;stroke:rgba(246,242,233,.1);stroke-width:5}
-  .gauge-arc{fill:none;stroke:url(#gaugeGrad);stroke-width:5;stroke-linecap:round;transition:stroke-dashoffset 1.1s cubic-bezier(.2,.7,.2,1)}
-  .gauge-core{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
-  .gauge-num{font-size:30px;line-height:1;color:#FCF9F2;letter-spacing:-.02em}
-  .gauge-den{font-family:var(--mono);font-size:7.5px;letter-spacing:.16em;color:rgba(246,242,233,.4);margin-top:4px}
-  .score-top{display:flex;align-items:center;gap:15px;position:relative;z-index:1}
-  .score-side{min-width:0;flex:1}
-  .badge-row{display:flex;align-items:center;gap:7px;margin-bottom:7px;flex-wrap:wrap}
+  .hero-tags{display:flex;align-items:center;gap:9px;flex-wrap:wrap;position:relative;z-index:1}
   .badge{
     display:inline-flex;align-items:center;justify-content:center;
-    min-width:25px;height:25px;padding:0 8px;border-radius:2px;
-    font-family:var(--serif);font-size:14px;font-weight:700;letter-spacing:.02em;
+    font-family:var(--serif);font-weight:700;letter-spacing:.01em;
   }
-  .badge-lv{font-size:8.5px;letter-spacing:.13em;text-transform:uppercase;font-family:var(--mono);color:rgba(246,242,233,.42)}
+  .badge-lg{min-width:47px;height:47px;padding:0 12px;border-radius:4px;font-size:25px;
+    box-shadow:0 10px 26px -14px rgba(198,166,103,.7)}
+  .badge-lv{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-family:var(--mono);color:rgba(246,242,233,.62);line-height:1.3}
+  .hero-pills{display:flex;flex-direction:column;gap:5px;min-width:0;flex:1}
   .persona-pill{
-    display:inline-flex;align-items:center;padding:3px 7px;border-radius:2px;
-    border:1px solid rgba(198,166,103,.34);background:rgba(198,166,103,.1);
-    font-size:9px;letter-spacing:.01em;color:var(--gold-lt);white-space:nowrap;
+    display:inline-flex;align-items:center;align-self:flex-start;padding:4px 9px;border-radius:3px;
+    border:1px solid rgba(198,166,103,.36);background:rgba(198,166,103,.1);
+    font-size:11.5px;letter-spacing:.01em;color:var(--gold-lt);white-space:nowrap;
   }
+  .hero-major{margin:6px 0 0;font-size:11.5px;color:rgba(246,242,233,.55);letter-spacing:-.01em;word-break:keep-all}
   .b-gold{background:linear-gradient(135deg,#EEDCAE,#C6A667);color:#121A24}
   .b-emerald{background:linear-gradient(135deg,#6FCBAF,#2E9E7E);color:#08150F}
   .b-amber{background:linear-gradient(135deg,#E0B478,#C8923F);color:#1A1207}
   .b-crimson{background:linear-gradient(135deg,#CE867D,#B4574E);color:#1B0C0A}
-  .score-head{margin:13px 0 0;padding-top:12px;border-top:1px solid rgba(246,242,233,.1);font-size:16px;line-height:1.42;font-weight:700;letter-spacing:-.03em;word-break:keep-all;position:relative;z-index:1}
-  .score-major{margin:5px 0 0;font-size:10.5px;color:rgba(246,242,233,.5);letter-spacing:-.01em;word-break:keep-all}
 
-  .verdict{
-    margin:13px 0 0;padding:0 2px;font-size:12.5px;line-height:1.72;color:rgba(246,242,233,.76);
-    word-break:keep-all;
+  .hero-score{display:flex;align-items:baseline;gap:7px;margin-top:12px;position:relative;z-index:1}
+  .huge-score{
+    font-family:var(--serif);font-size:clamp(66px,19vw,80px);line-height:.84;font-weight:400;
+    letter-spacing:-.055em;color:#FFFDF8;
+    text-shadow:0 0 44px rgba(198,166,103,.3);
   }
-  .verdict p{margin:0}
-  .verdict p + p{margin-top:7px}
-  .verdict b{color:var(--gold-lt);font-weight:600}
+  .huge-den{font-family:var(--mono);font-size:17px;letter-spacing:.04em;color:rgba(246,242,233,.42)}
 
-  .block{margin-top:24px}
-  .block-head{display:flex;align-items:baseline;gap:9px;padding-bottom:8px;border-bottom:1px solid rgba(246,242,233,.09);margin-bottom:13px}
-  .block-no{font-family:var(--serif);font-size:11px;color:var(--gold)}
-  .block-title{margin:0;font-size:12.5px;font-weight:700;letter-spacing:-.02em;color:#F6F2E9;flex:1}
-  .block-note{font-family:var(--mono);font-size:7.5px;letter-spacing:.1em;color:rgba(246,242,233,.3);white-space:nowrap}
+  .gauge{position:relative;height:9px;margin-top:13px;border-radius:5px;background:rgba(246,242,233,.1);z-index:1}
+  .gauge-fill{
+    height:100%;width:0;border-radius:5px;
+    background:linear-gradient(90deg,#4FBFA0 0%,#C6A667 68%,#F0DEB4 100%);
+    box-shadow:0 0 16px rgba(198,166,103,.45);
+    transition:width 1.15s cubic-bezier(.2,.7,.2,1);
+  }
+  .gauge-tick{position:absolute;top:-5px;bottom:-5px;width:1px;background:rgba(6,15,26,.6)}
+  .gauge-knob{
+    position:absolute;top:50%;left:0;width:17px;height:17px;border-radius:50%;transform:translate(-50%,-50%);
+    background:#08131F;border:2.5px solid var(--gold-lt);
+    box-shadow:0 0 0 4px rgba(198,166,103,.16),0 0 18px rgba(198,166,103,.6);
+    transition:left 1.15s cubic-bezier(.2,.7,.2,1);
+  }
+  .gauge-scale{position:relative;height:13px;margin-top:5px;z-index:1}
+  .gauge-scale span{
+    position:absolute;transform:translateX(-50%);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.04em;color:rgba(246,242,233,.3);
+  }
+  .gauge-scale span.now{color:var(--gold-lt);font-weight:700}
+  .gauge-note{display:flex;justify-content:space-between;margin-top:5px;font-family:var(--mono);font-size:10px;letter-spacing:.02em;color:rgba(246,242,233,.42);position:relative;z-index:1}
+  .gauge-note .up{color:var(--emerald-lt)}
+  .gauge-note .down{color:#DF958A}
+  .up{color:var(--emerald-lt)}
+  .down{color:#DF958A}
 
-  .bar-row{margin-bottom:14px}
-  .bar-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:5px}
-  .bar-name{font-size:11.5px;color:rgba(246,242,233,.85)}
-  .bar-val{font-size:13.5px;color:#FBF8F1;letter-spacing:-.01em}
-  .bar-val i{font-family:var(--mono);font-style:normal;font-size:8px;color:rgba(246,242,233,.35);margin-left:2px}
-  .bar-track{position:relative;height:6px;border-radius:2px;background:rgba(246,242,233,.08);overflow:visible}
-  .bar-fill{height:100%;border-radius:2px;transition:width 1s cubic-bezier(.2,.7,.2,1)}
-  .f-high{background:linear-gradient(90deg,#1F7A61,#57C4A5)}
+  .hero-head{
+    margin:13px 0 0;font-size:clamp(21px,5.7vw,24px);line-height:1.28;font-weight:800;
+    letter-spacing:-.045em;color:#FDFBF5;word-break:keep-all;position:relative;z-index:1;
+  }
+  .hero-core{
+    margin:8px 0 0;font-size:13.5px;line-height:1.62;color:rgba(246,242,233,.74);
+    word-break:keep-all;position:relative;z-index:1;
+  }
+  .hero-core b{color:var(--gold-lt);font-weight:600}
+
+  /* 세 역량 요약 */
+  .axis{
+    margin-top:11px;padding:13px 15px 9px;border-radius:8px;
+    border:1px solid rgba(246,242,233,.1);background:rgba(255,253,247,.035);
+  }
+  .axis-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:12px}
+  .axis-title{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(246,242,233,.5)}
+  .axis-src{font-family:var(--mono);font-size:9px;letter-spacing:.06em;color:rgba(246,242,233,.3)}
+  .axis-row{display:flex;align-items:center;gap:11px;margin-bottom:8px}
+  .axis-name{flex:0 0 auto;width:96px;font-size:13px;color:rgba(246,242,233,.88);letter-spacing:-.03em;line-height:1.25}
+  .axis-track{flex:1;height:9px;border-radius:5px;background:rgba(246,242,233,.09);position:relative}
+  .axis-fill{display:block;height:100%;width:0;border-radius:5px;transition:width 1.05s cubic-bezier(.2,.7,.2,1)}
+  .f-high{background:linear-gradient(90deg,#1F7A61,#5AC8A8)}
   .f-mid{background:linear-gradient(90deg,#8E7440,#DCC188)}
   .f-low{background:linear-gradient(90deg,#7B4A44,#C08076)}
-  .bar-base{position:absolute;top:-3px;bottom:-3px;width:1px;background:rgba(246,242,233,.55)}
-  .bar-base::after{content:"";position:absolute;top:-1px;left:-2px;width:5px;height:5px;border-radius:50%;background:rgba(246,242,233,.7)}
-  .bar-note{display:flex;justify-content:space-between;margin-top:4px;font-family:var(--mono);font-size:8px;letter-spacing:.04em;color:rgba(246,242,233,.32)}
-  .up{color:var(--emerald-lt)}
-  .down{color:#D98C80}
-  .bench-note{display:flex;align-items:center;gap:6px;margin-top:2px;font-size:9px;color:rgba(246,242,233,.3)}
-  .bench-note .ln{width:9px;height:1px;background:rgba(246,242,233,.55);display:inline-block}
+  .axis-base{position:absolute;top:-4px;bottom:-4px;width:1px;background:rgba(246,242,233,.5)}
+  .axis-val{flex:0 0 auto;width:30px;text-align:right;font-family:var(--serif);font-size:17px;color:#FCFAF3}
+  .axis-foot{margin-top:2px;font-size:11.5px;line-height:1.5;color:rgba(246,242,233,.42);word-break:keep-all}
+  .axis-foot b{color:rgba(246,242,233,.72);font-weight:600}
+
+  .detail-btn{
+    width:100%;margin-top:10px;padding:14px 16px;border-radius:5px;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;gap:9px;
+    border:1px solid rgba(198,166,103,.5);
+    background:linear-gradient(180deg, rgba(198,166,103,.16), rgba(198,166,103,.05));
+    color:var(--gold-lt);font-size:14.5px;font-weight:700;letter-spacing:-.02em;
+    transition:background .18s ease,transform .12s ease;
+  }
+  .detail-btn:active{transform:scale(.99);background:rgba(198,166,103,.24)}
+  .detail-btn .arw{font-family:var(--mono);font-size:13px;opacity:.75}
+
+  .actions{display:flex;flex-direction:column;gap:7px;margin-top:10px}
+  .cta{
+    position:relative;width:100%;display:flex;align-items:center;justify-content:center;gap:9px;
+    padding:16px 18px;border:0;border-radius:5px;cursor:pointer;
+    background:linear-gradient(135deg,#F1DFB4 0%,#C6A667 46%,#A5854A 100%);
+    color:#101A25;font-size:16px;font-weight:800;letter-spacing:-.02em;
+    box-shadow:0 16px 38px -14px rgba(198,166,103,.75), inset 0 1px 0 rgba(255,255,255,.45);
+    transition:transform .16s ease, box-shadow .16s ease;
+  }
+  .cta:active{transform:scale(.985);box-shadow:0 8px 20px -12px rgba(198,166,103,.7)}
+  .cta .arw{font-family:var(--mono);font-size:13px;opacity:.7}
+  .btn-outline{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    padding:14px;border-radius:5px;border:1px solid rgba(246,242,233,.2);
+    background:rgba(255,253,247,.03);color:rgba(246,242,233,.9);font-size:14.5px;font-weight:600;
+    text-decoration:none;letter-spacing:-.02em;transition:background .18s ease;
+  }
+  .btn-outline:active{background:rgba(198,166,103,.14)}
+  .btn-ghost{
+    padding:10px;border:0;background:transparent;color:rgba(246,242,233,.5);
+    font-size:12.5px;letter-spacing:.01em;cursor:pointer;text-decoration:underline;text-underline-offset:3px;
+    text-decoration-color:rgba(246,242,233,.24);
+  }
+  .result-foot{margin-top:10px;padding-top:8px;border-top:1px solid rgba(246,242,233,.08);display:flex;flex-direction:column;gap:7px}
+  .result-foot .creator{font-size:8.5px;letter-spacing:.16em;color:rgba(246,242,233,.42);text-transform:uppercase}
+  .result-foot .creator b{color:rgba(198,166,103,.9);font-weight:500}
+  .result-foot .src-mini{font-size:8.5px;max-width:none;text-align:left;line-height:1.5;color:rgba(246,242,233,.28)}
+
+  /* ---------- detail sheet ---------- */
+  .sheet{position:fixed;inset:0;z-index:80;display:none}
+  .sheet.open{display:block}
+  .sheet-back{position:absolute;inset:0;background:rgba(3,8,15,.74);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);animation:fadeIn .22s ease both}
+  .sheet-card{
+    position:absolute;left:0;right:0;bottom:0;max-width:460px;margin:0 auto;
+    max-height:92dvh;display:flex;flex-direction:column;
+    background:linear-gradient(180deg,#0C1B2A 0%,#08111C 100%);
+    border-top:1px solid rgba(198,166,103,.34);border-radius:18px 18px 0 0;
+    box-shadow:0 -30px 80px -30px rgba(0,0,0,.9);
+    animation:sheetUp .32s cubic-bezier(.22,.61,.36,1) both;
+  }
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  @keyframes sheetUp{from{transform:translateY(28px);opacity:.4}to{transform:none;opacity:1}}
+  .sheet-head{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    padding:16px 20px 13px;border-bottom:1px solid rgba(246,242,233,.09);flex:0 0 auto;
+  }
+  .sheet-head-l{display:flex;flex-direction:column;gap:3px;min-width:0}
+  .sheet-title{margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.03em;color:#FCFAF3}
+  .sheet-sub{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:rgba(198,166,103,.8);text-transform:uppercase}
+  .sheet-close{
+    width:36px;height:36px;flex:0 0 auto;border-radius:50%;cursor:pointer;
+    border:1px solid rgba(246,242,233,.18);background:rgba(255,253,247,.04);
+    color:rgba(246,242,233,.8);font-size:15px;line-height:1;display:flex;align-items:center;justify-content:center;
+  }
+  .sheet-close:active{background:rgba(255,253,247,.1)}
+  .sheet-body{overflow-y:auto;overscroll-behavior:contain;padding:2px 20px calc(30px + env(safe-area-inset-bottom))}
+
+  .block{margin-top:26px}
+  .block:first-child{margin-top:20px}
+  .block-head{display:flex;align-items:baseline;gap:9px;padding-bottom:9px;border-bottom:1px solid rgba(246,242,233,.1);margin-bottom:14px}
+  .block-no{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--gold)}
+  .block-title{margin:0;font-size:14.5px;font-weight:800;letter-spacing:-.03em;color:#F8F4EC;flex:1}
+  .block-note{font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:rgba(246,242,233,.32);white-space:nowrap}
 
   .quote{
-    margin:0 0 12px;padding:12px 14px 11px;border-left:2px solid rgba(198,166,103,.55);
-    background:linear-gradient(90deg, rgba(198,166,103,.09), rgba(198,166,103,.01));
-    border-radius:0 3px 3px 0;
+    margin:0 0 14px;padding:14px 16px 13px;border-left:2px solid rgba(198,166,103,.6);
+    background:linear-gradient(90deg, rgba(198,166,103,.1), rgba(198,166,103,.01));
+    border-radius:0 4px 4px 0;
   }
-  .quote p{margin:0;font-size:12px;line-height:1.62;color:rgba(246,242,233,.82);word-break:keep-all}
-  .quote span{display:block;margin-top:6px;font-family:var(--mono);font-size:8px;letter-spacing:.08em;color:rgba(198,166,103,.72)}
+  .quote p{margin:0;font-size:13px;line-height:1.68;color:rgba(246,242,233,.85);word-break:keep-all}
+  .quote span{display:block;margin-top:7px;font-family:var(--mono);font-size:9px;letter-spacing:.08em;color:rgba(198,166,103,.75)}
 
-  .expo{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 13px;border:1px solid rgba(246,242,233,.1);border-radius:3px;margin-bottom:11px}
-  .expo-k{font-size:10px;color:rgba(246,242,233,.5);letter-spacing:.02em}
-  .expo-v{display:flex;align-items:baseline;gap:4px}
-  .expo-v b{font-family:var(--serif);font-size:21px;font-weight:400;color:#FBF8F1;letter-spacing:-.01em}
-  .expo-v i{font-family:var(--mono);font-style:normal;font-size:8.5px;color:rgba(246,242,233,.35)}
-  .expo-band{font-size:9px;padding:3px 7px;border-radius:2px;letter-spacing:.02em}
+  .expo{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 14px;border:1px solid rgba(246,242,233,.11);border-radius:4px;margin-bottom:13px}
+  .expo-k{font-size:11.5px;color:rgba(246,242,233,.55);letter-spacing:.01em;word-break:keep-all}
+  .expo-v{display:flex;align-items:baseline;gap:5px}
+  .expo-v b{font-family:var(--serif);font-size:24px;font-weight:400;color:#FBF8F1;letter-spacing:-.01em}
+  .expo-v i{font-family:var(--mono);font-style:normal;font-size:9px;color:rgba(246,242,233,.38)}
+  .expo-band{font-size:9.5px;padding:3px 7px;border-radius:2px;letter-spacing:.02em;white-space:nowrap}
   .bd-high{background:rgba(180,87,78,.16);color:#E1A199;border:1px solid rgba(180,87,78,.3)}
   .bd-mid{background:rgba(200,146,63,.14);color:#E4BE86;border:1px solid rgba(200,146,63,.28)}
   .bd-low{background:rgba(46,158,126,.14);color:#7FCDB4;border:1px solid rgba(46,158,126,.3)}
 
-  .diag{margin:0;font-size:12.5px;line-height:1.72;color:rgba(246,242,233,.78);word-break:keep-all}
+  .diag{margin:0;font-size:13px;line-height:1.74;color:rgba(246,242,233,.8);word-break:keep-all}
 
-  /* 점수 산출 기준 */
-  .basis{border-top:1px solid rgba(246,242,233,.07)}
-  .bs-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:8px 2px;border-bottom:1px solid rgba(246,242,233,.06);font-size:11.5px}
-  .bs-k{color:rgba(246,242,233,.72)}
-  .bs-k i{font-style:normal;font-family:var(--mono);font-size:8px;letter-spacing:.05em;color:rgba(198,166,103,.7);margin-left:5px}
-  .bs-v{font-family:var(--mono);font-size:11px;color:#FBF8F1;white-space:nowrap}
-  .bs-sub{margin-top:-3px;padding:0 2px 5px;font-family:var(--mono);font-size:8.5px;letter-spacing:.02em;color:rgba(246,242,233,.44);line-height:1.5}
+  .basis{border-top:1px solid rgba(246,242,233,.08)}
+  .bs-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:10px 2px;border-bottom:1px solid rgba(246,242,233,.07);font-size:13px}
+  .bs-k{color:rgba(246,242,233,.75)}
+  .bs-k i{font-style:normal;font-family:var(--mono);font-size:8.5px;letter-spacing:.05em;color:rgba(198,166,103,.75);margin-left:5px}
+  .bs-v{font-family:var(--mono);font-size:12px;color:#FBF8F1;white-space:nowrap}
+  .bs-sub{margin-top:-4px;padding:0 2px 6px;font-family:var(--mono);font-size:9.5px;letter-spacing:.02em;color:rgba(246,242,233,.46);line-height:1.55}
   .bs-sum .bs-k{color:var(--gold-lt)}
-  .bs-sum .bs-v{color:var(--gold-lt);font-size:12px}
-  .bs-note{margin:10px 0 0;font-size:10.5px;line-height:1.6;color:rgba(246,242,233,.4);word-break:keep-all}
+  .bs-sum .bs-v{color:var(--gold-lt);font-size:13px}
+  .bs-note{margin:12px 0 0;font-size:11.5px;line-height:1.62;color:rgba(246,242,233,.42);word-break:keep-all}
 
-  /* 등급 기준표 */
-  .gt{border-top:1px solid rgba(246,242,233,.07)}
-  .gt-row{display:flex;align-items:baseline;gap:9px;padding:7px 2px;border-bottom:1px solid rgba(246,242,233,.06)}
-  .gt-g{flex:0 0 auto;width:20px;font-family:var(--serif);font-size:12px;color:rgba(246,242,233,.6)}
-  .gt-r{flex:0 0 auto;width:58px;font-family:var(--mono);font-size:8.5px;color:rgba(246,242,233,.4);white-space:nowrap}
-  .gt-d{flex:1;font-size:11px;line-height:1.45;color:rgba(246,242,233,.68);word-break:keep-all}
-  .gt-row.now{background:rgba(198,166,103,.09);box-shadow:inset 2px 0 0 var(--gold);padding-left:7px}
+  .gt{border-top:1px solid rgba(246,242,233,.08)}
+  .gt-row{display:flex;align-items:baseline;gap:9px;padding:9px 2px;border-bottom:1px solid rgba(246,242,233,.07)}
+  .gt-g{flex:0 0 auto;width:22px;font-family:var(--serif);font-size:13px;color:rgba(246,242,233,.62)}
+  .gt-r{flex:0 0 auto;width:62px;font-family:var(--mono);font-size:9px;color:rgba(246,242,233,.42);white-space:nowrap}
+  .gt-d{flex:1;font-size:12px;line-height:1.5;color:rgba(246,242,233,.72);word-break:keep-all}
+  .gt-row.now{background:rgba(198,166,103,.1);box-shadow:inset 2px 0 0 var(--gold);padding-left:8px}
   .gt-row.now .gt-g{color:var(--gold-lt)}
-  .gt-now{flex:0 0 auto;font-family:var(--mono);font-size:7.5px;letter-spacing:.08em;color:var(--gold-lt);border:1px solid rgba(198,166,103,.4);border-radius:2px;padding:1px 4px}
+  .gt-now{flex:0 0 auto;font-family:var(--mono);font-size:8px;letter-spacing:.08em;color:var(--gold-lt);border:1px solid rgba(198,166,103,.45);border-radius:2px;padding:1px 4px}
 
-  .rx{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-  .rx li{display:flex;gap:10px;padding:12px 13px;border-radius:3px;background:rgba(255,253,247,.04);border:1px solid rgba(246,242,233,.08)}
+  .rx{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .rx li{display:flex;gap:11px;padding:14px 14px;border-radius:4px;background:rgba(255,253,247,.045);border:1px solid rgba(246,242,233,.09)}
   .rx-tag{
     flex:0 0 auto;align-self:flex-start;margin-top:1px;
-    font-size:8.5px;letter-spacing:.02em;color:rgba(198,166,103,.85);
-    border:1px solid rgba(198,166,103,.28);border-radius:2px;padding:2px 5px;white-space:nowrap;
+    font-size:9.5px;letter-spacing:.02em;color:rgba(198,166,103,.9);
+    border:1px solid rgba(198,166,103,.3);border-radius:2px;padding:2px 6px;white-space:nowrap;
   }
-  .rx p{margin:0;font-size:12px;line-height:1.66;color:rgba(246,242,233,.8);word-break:keep-all}
+  .rx p{margin:0;font-size:13px;line-height:1.7;color:rgba(246,242,233,.84);word-break:keep-all}
 
-  .actions{display:flex;flex-direction:column;gap:8px;margin-top:26px}
-  .cta{
-    position:relative;width:100%;display:flex;align-items:center;justify-content:center;gap:9px;
-    padding:16px 18px;border:0;border-radius:3px;cursor:pointer;
-    background:linear-gradient(135deg,#EFDCB0 0%,#C6A667 46%,#A5854A 100%);
-    color:#101A25;font-size:15px;font-weight:700;letter-spacing:-.01em;
-    box-shadow:0 14px 34px -14px rgba(198,166,103,.75), inset 0 1px 0 rgba(255,255,255,.45);
-    transition:transform .16s ease, box-shadow .16s ease;
-  }
-  .cta:active{transform:scale(.985);box-shadow:0 8px 20px -12px rgba(198,166,103,.7)}
-  .cta .arw{font-family:var(--mono);font-size:12px;opacity:.7}
-  .btn-outline{
-    display:flex;align-items:center;justify-content:center;gap:8px;
-    padding:14px 16px;border-radius:3px;border:1px solid rgba(198,166,103,.45);
-    background:transparent;color:var(--gold-lt);font-size:13px;font-weight:600;
-    text-decoration:none;letter-spacing:-.01em;transition:background .18s ease;
-  }
-  .btn-outline:active{background:rgba(198,166,103,.12)}
-  .btn-ghost{
-    padding:11px;border:0;background:transparent;color:rgba(246,242,233,.45);
-    font-size:11px;letter-spacing:.02em;cursor:pointer;text-decoration:underline;text-underline-offset:3px;
-    text-decoration-color:rgba(246,242,233,.22);
-  }
-  .result-foot{margin-top:22px;padding-top:12px;border-top:1px solid rgba(246,242,233,.08);display:flex;flex-direction:column;gap:7px}
-  .result-foot .creator{font-size:8px}
-  .result-foot .src-mini{font-size:8px;max-width:none;text-align:left;line-height:1.6}
+  .sheet-foot{margin-top:26px;font-size:10.5px;line-height:1.6;color:rgba(246,242,233,.3);word-break:keep-all}
 
   .toast{
     position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));transform:translate(-50%,14px);
@@ -417,10 +499,24 @@
     h1.title{font-size:22px}
     .lede{font-size:11px}
   }
+
+  /* 9th tile: general / unclassified */
+  .options.grid .opt:last-child{grid-column:1 / -1;min-height:74px;align-items:center}
+  .options.grid .opt:last-child .opt-no{align-self:center;line-height:1;margin-top:0}
+  .options.grid .opt:last-child .opt-txt b{font-size:15.5px}
+  .options.grid .opt:last-child .opt-txt i{font-size:11.5px}
+
+  /* starfield */
+  .starfield{
+    position:absolute;inset:0;z-index:0;pointer-events:none;display:block;
+    width:100%;height:100%;opacity:.9;
+  }
+  .screen{position:absolute;inset:0;display:none;overflow-y:auto;overscroll-behavior:contain}
 </style>
 </head>
 <body>
 <div class="app">
+  <canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
 
   <!-- ================= INTRO · GATE ================= -->
   <main class="screen intro is-active" id="screen-intro">
@@ -429,7 +525,9 @@
         <span class="brand-mark" aria-hidden="true"><span>B</span></span>
         <span class="brand-text">Bada&nbsp;Garden · Research</span>
       </div>
-      <span class="yr">2026</span>
+      <button class="share-mini" id="btn-share-intro" type="button" aria-label="테스트 공유하기">
+        <span>공유하기</span><span class="arw" aria-hidden="true">↗</span>
+      </button>
     </div>
 
     <div class="intro-head">
@@ -456,18 +554,18 @@
         </div>
       </div>
 
-      <p class="kicker">Major × Career</p>
+      <p class="kicker">전공 × 진로</p>
       <h1 class="title">내 자리는 AI 앞에서<br><em>얼마나 버티는가</em></h1>
-      <p class="lede">신분을 고르십시오. 8문항, 2분.</p>
+      <p class="lede">지금 내 상황을 고르십시오. 8문항, 2분.</p>
     </div>
 
     <div class="gate" id="gate">
-      <p class="gate-label">신분 선택</p>
+      <p class="gate-label">지금 내 상황</p>
     </div>
 
     <div class="intro-foot">
       <span class="creator">Creator · <b>바다정원</b></span>
-      <span class="src-mini">Dallas Fed WP2642 (2026.11)<br>한국경제인협회 (2026.11)</span>
+      <span class="src-mini">댈러스 연방준비은행<br>연구보고서 (2026.11)<br>한국경제인협회 조사</span>
     </div>
   </main>
 
@@ -497,6 +595,21 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </div>
 
+<!-- ================= DETAIL SHEET ================= -->
+<div class="sheet" id="sheet" aria-hidden="true">
+  <div class="sheet-back" id="sheet-back"></div>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <div class="sheet-head">
+      <div class="sheet-head-l">
+        <h2 class="sheet-title" id="sheet-title">진단 기준 · 맞춤 처방</h2>
+        <span class="sheet-sub" id="sheet-sub"></span>
+      </div>
+      <button class="sheet-close" id="sheet-close" type="button" aria-label="닫기">✕</button>
+    </div>
+    <div class="sheet-body" id="sheet-body"></div>
+  </div>
+</div>
+
 <script>
 (function(){
   "use strict";
@@ -510,19 +623,20 @@
     { no:"05", exp:44 },
     { no:"06", exp:52 },
     { no:"07", exp:50 },
-    { no:"08", exp:66 }
+    { no:"08", exp:66 },
+    { no:"09", exp:58 }
   ];
 
   var BENCH = { d:73.9, p:73.2, c:72.5 };
-  var AXIS_NAME = { d:"데이터 해석", p:"문제정의", c:"비판적 사고" };
+  var AXIS_NAME = { d:"데이터 이해력", p:"문제 해결력", c:"비판적 판단력" };
 
   var BANDS = [
-    { g:"S",  range:"88 ~ 100", d:"판단·책임을 쥠. 대체 논의의 대상이 아님" },
-    { g:"A",  range:"80 ~ 87",  d:"핵심 축 하나가 방어됨. 증명 없으면 평가에서 밀림" },
-    { g:"B+", range:"72 ~ 79",  d:"흔한 상위권. 가격 협상에서 먼저 양보함" },
-    { g:"B",  range:"64 ~ 71",  d:"대체되진 않으나 협상력이 깎임. 상위 20%와 격차" },
-    { g:"C+", range:"56 ~ 63",  d:"경계. 1년 안에 이동하지 않으면 선택지가 줄어듦" },
-    { g:"C",  range:"35 ~ 55",  d:"1차 대체 구간. 일의 주도권을 AI에 넘긴 상태" }
+    { g:"S",  range:"88 ~ 100", d:"판단과 책임을 쥐고 있습니다. 대체 논의의 대상이 아닙니다" },
+    { g:"A",  range:"80 ~ 87",  d:"핵심 역량 하나가 지켜집니다. 기록으로 남기지 않으면 평가에서 밀립니다" },
+    { g:"B+", range:"72 ~ 79",  d:"흔한 상위권입니다. 임금 협상에서 먼저 물러섭니다" },
+    { g:"B",  range:"64 ~ 71",  d:"대체되지는 않지만 협상력이 떨어집니다. 상위 20%와 차이가 여기서 벌어집니다" },
+    { g:"C+", range:"56 ~ 63",  d:"경계선입니다. 1년 안에 움직이지 않으면 선택지가 줄어듭니다" },
+    { g:"C",  range:"35 ~ 55",  d:"가장 먼저 대체되는 구간입니다. 일의 주도권을 AI에 넘긴 상태입니다" }
   ];
 
   var PERSONAS = [
@@ -533,134 +647,137 @@
       name:"학생 · 학부모",
       sub:"진학 · 전공 탐색",
       summaryLabel:"진학 방어력",
-      majorQ:"지금 보는 계열은?",
+      majorQ:"지금 보고 있는 계열은 무엇입니까?",
       majorSub:"계열마다 진단이 다릅니다.",
       labels:[
-        {n:"경영·경제·회계", s:"상경계열"},
-        {n:"법·행정·사회", s:"법대·사회계열"},
-        {n:"컴퓨터·SW·AI", s:"공대·소프트웨어"},
+        {n:"경영·경제·회계", s:"상경 계열"},
+        {n:"법·행정·사회", s:"법학·사회 계열"},
+        {n:"컴퓨터·소프트웨어·AI", s:"공학·소프트웨어"},
         {n:"어문·미디어", s:"인문·언론"},
-        {n:"의약·생명·보건", s:"의대·약대·보건"},
+        {n:"의약·생명·보건", s:"의학·약학·보건"},
         {n:"공학·반도체", s:"기계·전기·신소재"},
         {n:"교육·심리·상담", s:"사범대·심리"},
-        {n:"예체능·디자인", s:"미대·건축"}
+        {n:"예체능·디자인", s:"미술·건축"},
+        {n:"일반 · 기타", s:"진로 미정 · 아직 모름"}
       ],
       diag:[
-        "결산·리포트·엑셀. 학부 상경계열 커리큘럼의 절반을 AI가 더 빠르게 합니다. 남는 것은 숫자를 의심하는 사람입니다.",
+        "결산·보고서·엑셀 작업은 AI가 더 빠르게 합니다. 상경 계열 교육과정의 절반이 여기에 해당합니다. 남는 것은 숫자를 의심하는 사람입니다.",
         "판례 검색과 서식 초안은 이미 자동화됐습니다. 학부 법학이 가르치는 절반이 그 기술입니다.",
-        "코드 생산이 가장 먼저 자동화된 축입니다. 문법을 외우는 시간의 값이 0에 가까워지고 있습니다.",
-        "번역·요약·기사 초안. AI가 대표적으로 가져간 영역입니다. 언어 자체를 파는 전공은 이미 성립하지 않습니다.",
-        "신체와 자격이 방어선입니다. 노출도는 낮게 잡힙니다. 기록·문헌·1차 상담은 예외입니다.",
-        "도면과 시뮬레이션 반복은 AI가 가져갑니다. 수율·안전·물리 제약만 현장에 남습니다.",
+        "프로그램 코드 작성이 가장 먼저 자동화된 영역입니다. 문법을 외우는 시간의 값이 0에 가까워지고 있습니다.",
+        "번역·요약·기사 초안은 AI가 대표적으로 맡은 영역입니다. 언어 자체를 파는 전공은 이미 성립하기 어렵습니다.",
+        "면허와 전문 자격이 방어선입니다. 대체 위험도는 낮게 잡힙니다. 다만 기록·문헌·1차 상담은 예외입니다.",
+        "도면 작성과 반복 계산은 AI가 맡습니다. 생산성·안전·물리적 제약만 현장에 남습니다.",
         "지식 전달과 1차 조언은 대체됩니다. 관계와 돌봄은 대체되지 않습니다. 문제는 자격입니다.",
-        "이미지와 시안 생산은 큰 타격을 받았습니다. 건축만 법규·시공 책임으로 버팁니다."
+        "이미지와 디자인 초안 제작은 큰 타격을 받았습니다. 건축만 법규와 시공 책임으로 버팁니다.",
+        "계열을 아직 정하지 않았다면, 지금 정할 필요는 없습니다. 어느 계열을 골라도 공통으로 요구되는 것은 숫자를 읽는 힘과 근거를 확인하는 습관입니다. 이 둘을 먼저 쌓으면 계열을 늦게 정해도 손해가 적습니다."
       ],
       rx:[
-        "회계감사·재무분석·계량 과목을 넣으십시오. 숫자를 만드는 사람은 남지 않습니다.",
-        "조문 암기보다 사실관계 재구성입니다. 모의재판을 두 번은 해 두십시오.",
+        "회계감사·재무분석·통계 과목을 넣으십시오. 숫자를 만드는 사람은 남지 않습니다.",
+        "조문 암기보다 사실관계를 다시 짜는 훈련이 중요합니다. 모의재판을 두 번은 해 두십시오.",
         "무엇을 만들지 정의하는 프로젝트 하나를 끝내십시오. 문법 숙달은 값이 없습니다.",
-        "편집·검수·취재를 붙이십시오. 글 쓰는 사람은 이미 넘칩니다.",
-        "임상 판단과 환자 커뮤니케이션에 시간을 쓰십시오. 기록 업무는 AI 몫입니다.",
-        "수율·공정 데이터를 읽는 통계를 얹으십시오. 도면 반복은 AI가 합니다.",
+        "편집·검수·취재를 붙이십시오. 글만 쓰는 사람은 이미 넘칩니다.",
+        "임상 판단과 환자와의 소통에 시간을 쓰십시오. 기록 업무는 AI 몫입니다.",
+        "생산성과 공정 자료를 읽는 통계를 더하십시오. 도면 반복은 AI가 합니다.",
         "자격 요건과 실습 시간을 학년 초에 확정하십시오. 늦으면 문이 닫힙니다.",
-        "아트디렉터로 올라가십시오. 제작자의 값은 이미 정해졌습니다."
+        "디자인을 지휘하는 자리로 올라가십시오. 제작 단가는 이미 정해졌습니다.",
+        "관심 있는 계열 두 곳의 교육과정을 나란히 펴 보십시오. 두 곳에 공통으로 들어 있는 과목이 남는 능력입니다."
       ],
       weak:{
         d:"숫자를 읽는 훈련이 비어 있습니다. 통계 기사에서 표본과 분모를 매번 확인하십시오.",
-        p:"문제 정의가 약합니다. 답을 찾기 전에 문제를 한 문장으로 쓰십시오.",
-        c:"반증이 없습니다. 교과서 결론에 반대 근거를 하나씩 붙이십시오."
+        p:"문제를 정의하는 힘이 약합니다. 답을 찾기 전에 문제를 한 문장으로 쓰십시오.",
+        c:"반대 근거를 찾지 않습니다. 교과서 결론에 반대 근거를 하나씩 붙여 보십시오."
       },
       band:{
         hi:"이 습관이 방어선입니다. 면접과 자기소개서에 사례로 남기십시오.",
-        mid:"방향은 맞습니다. 검증·정의 과목 하나면 닫힙니다.",
-        lo:"노출도와 역량이 함께 불리합니다. 다음 학기 과목의 절반을 바꾸십시오."
+        mid:"방향은 맞습니다. 확인과 정의를 다루는 과목 하나면 채워집니다.",
+        lo:"대체 위험도와 역량이 함께 불리합니다. 다음 학기 과목의 절반을 바꾸십시오."
       },
       questions:[
         {
           k:"학습 습관",
-          t:"모르는 개념이 나왔을 때, 가장 먼저 하는 일은?",
+          t:"모르는 개념이 나오면 가장 먼저 하는 일은 무엇입니까?",
           s:"",
           o:[
-            { t:"AI에게 바로 설명을 요청한다", w:{d:0,p:1,c:1} },
+            { t:"AI에게 바로 설명을 부탁한다", w:{d:0,p:1,c:1} },
             { t:"교과서 색인에서 먼저 찾는다", w:{d:1,p:1,c:2} },
-            { t:"설명을 듣고 내 예시로 다시 말해 본다", w:{d:1,p:3,c:2} },
-            { t:"AI에게 반례를 들어 설명해 달라고 한다", w:{d:2,p:2,c:3} }
+            { t:"설명을 듣고 내 말로 다시 정리해 본다", w:{d:1,p:3,c:2} },
+            { t:"AI에게 반대 사례를 들어 설명해 달라고 한다", w:{d:2,p:2,c:3} }
           ]
         },
         {
-          k:"AI 의존도",
-          t:"AI로 3시간 만에 끝낸 보고서와, 사흘 걸려 직접 쓴 보고서. 더 인정하는 쪽은?",
-          s:"완성도는 같습니다.",
+          k:"AI 활용 태도",
+          t:"AI로 3시간 만에 끝낸 보고서와 사흘 걸려 직접 쓴 보고서가 있습니다. 완성도가 같다면 어느 쪽을 더 인정합니까?",
+          s:"",
           o:[
-            { t:"3시간 쪽. 시간을 아끼는 게 실력이다", w:{d:1,p:0,c:1} },
-            { t:"사흘 쪽. 직접 쓴 경험이 남는다", w:{d:1,p:1,c:2} },
-            { t:"사흘 쪽이되, 중간에 AI에게 반박을 받는다", w:{d:2,p:3,c:2} },
-            { t:"3시간 쪽이되, 결과물은 내가 다시 검증한다", w:{d:2,p:2,c:3} }
+            { t:"3시간 쪽이다. 시간을 아끼는 것이 실력이다", w:{d:1,p:0,c:1} },
+            { t:"사흘 쪽이다. 직접 쓴 경험이 남는다", w:{d:1,p:1,c:2} },
+            { t:"사흘 쪽이되, 중간에 AI에게 반대 의견을 받는다", w:{d:2,p:3,c:2} },
+            { t:"3시간 쪽이되, 결과는 내가 다시 확인한다", w:{d:2,p:2,c:3} }
           ]
         },
         {
           k:"진학 기준",
-          t:"전공을 고를 때 가장 무겁게 보는 것은?",
+          t:"전공을 고를 때 가장 중요하게 보는 것은 무엇입니까?",
           s:"",
           o:[
             { t:"성적에 맞춰 갈 수 있는 곳", w:{d:0,p:0,c:1} },
-            { t:"내가 오래 흥미를 잃지 않을 분야", w:{d:1,p:2,c:1} },
+            { t:"오래 흥미를 잃지 않을 분야", w:{d:1,p:2,c:1} },
             { t:"AI가 대신하기 어려운 일인지", w:{d:2,p:2,c:2} },
-            { t:"선배들이 실제로 어디로 가는지", w:{d:3,p:1,c:1} }
+            { t:"선배들이 실제로 어디로 취업하는지", w:{d:3,p:1,c:1} }
           ]
         },
         {
-          k:"대학원",
-          t:"석사 진학을 생각한다면, 같은 전공과 다른 분야 결합 중 어느 쪽인가?",
-          s:"같은 전공 석사는 임금 하락을 상쇄하지 못했습니다.",
+          k:"대학원 진학",
+          t:"대학원에 간다면 같은 전공과 다른 분야를 함께하는 과정 중 어느 쪽을 고르겠습니까?",
+          s:"같은 전공 대학원 진학은 임금 하락을 막지 못했습니다.",
           o:[
-            { t:"같은 전공 석사로 깊이를 판다", w:{d:2,p:2,c:0} },
-            { t:"일단 취업하고 필요할 때 다시 정한다", w:{d:2,p:1,c:1} },
+            { t:"같은 전공 대학원에서 깊이 있게 공부한다", w:{d:2,p:2,c:0} },
+            { t:"먼저 취업하고 필요할 때 다시 정한다", w:{d:2,p:1,c:1} },
             { t:"성적이 나오면 정한다", w:{d:0,p:0,c:0} },
-            { t:"다른 계열과 결합한 융합 과정", w:{d:2,p:3,c:2} }
+            { t:"다른 계열과 함께하는 융합 과정", w:{d:2,p:3,c:2} }
           ]
         },
         {
-          k:"숫자 감각",
-          t:"통계 그래프를 봤을 때 먼저 눈이 가는 곳은?",
+          k:"통계 읽기",
+          t:"통계 그래프를 보면 먼저 눈이 가는 곳은 어디입니까?",
           s:"",
           o:[
             { t:"결론을 말하는 제목과 문장", w:{d:0,p:1,c:1} },
-            { t:"축의 단위와 눈금이 바뀐 지점", w:{d:3,p:1,c:2} },
+            { t:"눈금 단위가 바뀌는 지점", w:{d:3,p:1,c:2} },
             { t:"색과 디자인이 주는 인상", w:{d:0,p:0,c:0} },
             { t:"표본 수와 조사 대상", w:{d:2,p:2,c:2} }
           ]
         },
         {
-          k:"과목 설계",
-          t:"전공 선택 과목을 하나 더 들을 수 있다면?",
+          k:"과목 선택",
+          t:"전공 선택 과목을 하나 더 들을 수 있다면 무엇을 고르겠습니까?",
           s:"",
           o:[
             { t:"전공 안에서 가장 어려운 심화 과목", w:{d:2,p:2,c:0} },
-            { t:"성적 잘 나오는 과목", w:{d:0,p:1,c:0} },
-            { t:"통계·데이터 분석 과목", w:{d:3,p:1,c:1} },
+            { t:"성적이 잘 나오는 과목", w:{d:0,p:1,c:0} },
+            { t:"통계·자료 분석 과목", w:{d:3,p:1,c:1} },
             { t:"글쓰기·토론 과목", w:{d:1,p:2,c:2} }
           ]
         },
         {
           k:"AI 규칙",
-          t:"학교에 '과제 AI 사용 금지' 규정이 생겼다면?",
+          t:"학교에 '과제에 AI 사용 금지' 규정이 생겼다면 어떻게 하겠습니까?",
           s:"",
           o:[
             { t:"규정대로 손으로 다 쓴다", w:{d:1,p:1,c:2} },
-            { t:"AI를 쓰지 않되, AI가 낼 답을 예상해 대비한다", w:{d:2,p:2,c:3} },
-            { t:"규정은 규정이고, 몰래 쓴다", w:{d:0,p:1,c:0} },
-            { t:"어디까지 허용인지 선생님께 먼저 묻는다", w:{d:1,p:3,c:1} }
+            { t:"AI는 쓰지 않되, AI가 낼 답을 미리 생각해 대비한다", w:{d:2,p:2,c:3} },
+            { t:"규정은 규정일 뿐, 몰래 쓴다", w:{d:0,p:1,c:0} },
+            { t:"어디까지 허용되는지 선생님께 먼저 묻는다", w:{d:1,p:3,c:1} }
           ]
         },
         {
-          k:"정보 판별",
-          t:"유튜브에서 'AI 시대에 살아남는 전공 TOP 5'를 봤다면?",
+          k:"자료 판별",
+          t:"유튜브에서 'AI 시대에 살아남는 전공 상위 5개'를 봤다면 어떻게 하겠습니까?",
           s:"",
           o:[
             { t:"바로 저장하고 참고한다", w:{d:0,p:0,c:0} },
-            { t:"영상이 인용한 원자료를 찾아본다", w:{d:3,p:1,c:2} },
-            { t:"다른 출처와 결론이 같은지 비교한다", w:{d:2,p:1,c:3} },
+            { t:"영상이 인용한 원문 자료를 찾아본다", w:{d:3,p:1,c:2} },
+            { t:"다른 자료와 결론이 같은지 비교한다", w:{d:2,p:1,c:3} },
             { t:"학교 진로 선생님께 물어본다", w:{d:1,p:2,c:1} }
           ]
         }
@@ -673,134 +790,137 @@
       no:"02",
       name:"대학생 · 취준생",
       sub:"전공 심화 · 취업 · 대학원",
-      summaryLabel:"커리어 방어력",
-      majorQ:"지원할 분야는?",
-      majorSub:"전공 또는 목표 직무.",
+      summaryLabel:"취업 방어력",
+      majorQ:"지원할 분야는 무엇입니까?",
+      majorSub:"전공 또는 목표 직무를 고르십시오.",
       labels:[
         {n:"경영·회계·재무", s:"사무·금융 직무"},
         {n:"법학·행정", s:"법조·공공 직무"},
-        {n:"컴퓨터·SW", s:"개발·데이터 직무"},
+        {n:"컴퓨터·소프트웨어", s:"개발·데이터 직무"},
         {n:"어문·번역·미디어", s:"콘텐츠·번역 직무"},
-        {n:"의약학·간호·바이오", s:"임상·바이오 직무"},
+        {n:"의약학·간호·생명공학", s:"임상·생명공학 직무"},
         {n:"기계·전기·반도체", s:"제조·설비 직무"},
         {n:"심리·교육·상담", s:"교육·상담 직무"},
-        {n:"예술·디자인·건축", s:"디자인·건축 직무"}
+        {n:"예술·디자인·건축", s:"디자인·건축 직무"},
+        {n:"일반 · 기타", s:"진로 미정 · 일반 사무"}
       ],
       diag:[
-        "결산과 보고서 초안으로 실력을 증명하던 시장입니다. 그 증명이 사라졌습니다. 남는 것은 검증해 본 사람입니다.",
+        "결산과 보고서 초안으로 실력을 증명하던 시장입니다. 그 증명이 사라졌습니다. 남는 것은 직접 확인해 본 사람입니다.",
         "자격과 책임이 방어선입니다. 다만 사무 보조·문서 작성 채용은 이미 줄었습니다.",
-        "신입 개발이 가장 먼저 흔들렸습니다. 코드를 쓰는 능력은 이제 기본값입니다.",
-        "1차 생산을 AI가 맡습니다. 신입 자리는 사라지고 편집·검수·연출만 남습니다.",
-        "자격과 규제가 방어선입니다. 기록·문헌·데이터 정리는 이미 AI 몫입니다.",
-        "현장 비중이 커 대체가 느립니다. 설계 보조와 도면 반복은 빠르게 줄었습니다.",
+        "신입 개발자 자리가 가장 먼저 흔들렸습니다. 코드를 쓰는 능력은 이제 기본값입니다.",
+        "1차 제작을 AI가 맡습니다. 신입 자리는 사라지고 편집·검수·연출만 남습니다.",
+        "자격과 규제가 방어선입니다. 기록·문헌·자료 정리는 이미 AI 몫입니다.",
+        "현장 업무 비중이 커 대체가 느립니다. 설계 보조와 도면 반복은 빠르게 줄었습니다.",
         "자격이 방어선입니다. 학원 강의와 1차 상담은 이미 AI와 경쟁합니다.",
-        "디자인 신입이 가장 어렵습니다. 시안은 AI가 만듭니다. 건축은 책임이 남아 낫습니다."
+        "디자인 신입이 가장 어렵습니다. 디자인 초안은 AI가 만듭니다. 건축은 책임이 남아 낫습니다.",
+        "목표 직무가 아직 없어도 됩니다. 지금 시장이 공통으로 요구하는 것은 자료를 읽는 힘과 결과를 확인하는 습관입니다. 이 둘은 어느 직무로 가도 남습니다."
       ],
       rx:[
-        "감사·재무검증·내부통제로 가십시오. AI 재무모델을 반증한 사례를 포트폴리오에 넣으십시오.",
+        "감사·재무검증·내부통제 쪽으로 가십시오. AI 재무모델의 오류를 잡아낸 사례를 작업물에 넣으십시오.",
         "자격 일정을 먼저 확정하십시오. 서류 작성 능력만으로는 신입 자리가 없습니다.",
-        "테스트 설계·보안·모델 평가를 확보하십시오. 금융·의료·제조 도메인 하나를 붙이십시오.",
-        "브랜드 목소리를 설계하는 쪽으로 옮기십시오. 번역 단가는 이미 무너졌습니다.",
-        "임상시험·규제·데이터 해석을 인턴에서 확보하십시오. 기록만 맡는 인턴은 버리십시오.",
-        "설계 자동화·스마트팩토리 프로젝트를 하십시오. 인증과 시험 경험이 차별점입니다.",
-        "실습 시간과 프로그램 설계 경험입니다. 개인 상담 의존은 줄이십시오.",
-        "AI 생성물을 선별·편집한 파이프라인을 직접 만들어 포트폴리오로 내십시오."
+        "시험 설계·보안·AI 성능 평가를 확보하십시오. 금융·의료·제조 분야 중 하나를 더 붙이십시오.",
+        "브랜드 메시지를 설계하는 쪽으로 옮기십시오. 번역 단가는 이미 무너졌습니다.",
+        "임상시험·규제·자료 해석을 현장실습에서 확보하십시오. 기록만 맡는 실습은 피하십시오.",
+        "설계 자동화와 스마트공장 프로젝트를 하십시오. 인증과 시험 경험이 차별점입니다.",
+        "실습 시간과 교육과정 설계 경험입니다. 개인 상담에만 기대지 마십시오.",
+        "AI가 만든 결과물을 골라 다듬는 작업 절차를 직접 만들어 작업물로 내십시오.",
+        "관심 있는 직무 세 곳의 채용 공고를 모아 공통 요구 사항을 표로 만드십시오. 그 표가 진로를 정하는 기준이 됩니다."
       ],
       weak:{
-        d:"데이터 해석이 비어 있습니다. 전공 데이터로 분석 결과물 하나를 끝까지 만드십시오.",
-        p:"문제 정의가 약합니다. 지원 직무가 무엇을 해결하는 자리인지 한 문장으로 쓰십시오.",
-        c:"검증이 없습니다. AI 산출물의 출처를 확인하는 절차를 정해 두십시오."
+        d:"자료를 읽는 힘이 비어 있습니다. 전공 자료로 분석 결과물 하나를 끝까지 만드십시오.",
+        p:"문제를 정의하는 힘이 약합니다. 지원 직무가 무엇을 해결하는 자리인지 한 문장으로 쓰십시오.",
+        c:"확인 절차가 없습니다. AI 결과물의 출처를 확인하는 순서를 정해 두십시오."
       },
       band:{
         hi:"이 조합은 통합니다. 결과물을 지원 직무의 언어로 다시 써서 내십시오.",
-        mid:"한 축이 비었습니다. 이번 학기 안에 그 축을 채우는 경험을 만드십시오.",
-        lo:"스펙을 더 쌓기 전에 방향을 고치십시오. 대체 가능성이 낮은 직무로 좁히십시오."
+        mid:"한 영역이 비었습니다. 이번 학기 안에 그 영역을 채우는 경험을 만드십시오.",
+        lo:"자격과 학점을 더 쌓기 전에 방향을 고치십시오. 대체 가능성이 낮은 직무로 좁히십시오."
       },
       questions:[
         {
-          k:"과제 방식",
-          t:"리포트 과제를 받으면 어디서 시작하나?",
+          k:"보고서 작성",
+          t:"보고서 과제를 받으면 어디서부터 시작합니까?",
           s:"",
           o:[
             { t:"AI에게 목차부터 받는다", w:{d:1,p:1,c:1} },
             { t:"참고문헌부터 찾아 읽는다", w:{d:2,p:1,c:2} },
-            { t:"작년에 A+ 받은 선배 자료를 먼저 본다", w:{d:0,p:0,c:0} },
-            { t:"내 주장을 먼저 정하고 AI에게 반대 논거를 받는다", w:{d:2,p:3,c:2} }
+            { t:"성적이 좋았던 선배의 자료를 먼저 본다", w:{d:0,p:0,c:0} },
+            { t:"내 주장을 먼저 정하고 AI에게 반대 근거를 받는다", w:{d:2,p:3,c:2} }
           ]
         },
         {
-          k:"석사 · 결합",
-          t:"동일 전공 석사 2년과 이종 결합 2년, 어느 쪽에 걸겠나?",
+          k:"대학원 선택",
+          t:"같은 전공 대학원 2년과 다른 분야를 함께하는 2년, 어느 쪽을 고르겠습니까?",
           s:"",
           o:[
-            { t:"동일 전공 석사", w:{d:2,p:1,c:0} },
-            { t:"일단 졸업하고 시장 반응을 본다", w:{d:0,p:0,c:1} },
-            { t:"이종 결합. 조합이 차별화된다", w:{d:2,p:3,c:2} },
-            { t:"둘 다 아니라 인턴 2년", w:{d:2,p:1,c:1} }
+            { t:"같은 전공 대학원", w:{d:2,p:1,c:0} },
+            { t:"먼저 졸업하고 취업 시장 반응을 본다", w:{d:0,p:0,c:1} },
+            { t:"다른 분야와 함께하는 과정. 차별화가 된다", w:{d:2,p:3,c:2} },
+            { t:"둘 다 아니라 현장실습 2년", w:{d:2,p:1,c:1} }
           ]
         },
         {
-          k:"포트폴리오",
-          t:"포트폴리오에 가장 넣고 싶은 것은?",
+          k:"작업물 모음",
+          t:"취업 준비 작업물에 가장 넣고 싶은 것은 무엇입니까?",
           s:"",
           o:[
-            { t:"AI로 만든 결과물을 여러 개", w:{d:0,p:0,c:1} },
-            { t:"실무 프로젝트 경험", w:{d:2,p:1,c:1} },
-            { t:"AI 산출물을 내가 고친 과정의 기록", w:{d:2,p:2,c:3} },
-            { t:"내가 정의한 문제와 검증 결과", w:{d:2,p:3,c:2} }
+            { t:"AI로 만든 결과물 여러 개", w:{d:0,p:0,c:1} },
+            { t:"실제 업무 프로젝트 경험", w:{d:2,p:1,c:1} },
+            { t:"AI 결과물을 내가 고친 과정의 기록", w:{d:2,p:2,c:3} },
+            { t:"내가 정의한 문제와 확인 결과", w:{d:2,p:3,c:2} }
           ]
         },
         {
-          k:"직무 대체",
-          t:"지원하려는 직무가 AI로 대체될 수 있다는 말을 들었다면?",
+          k:"직무 전망",
+          t:"지원하려는 직무가 AI로 대체될 수 있다는 말을 들었다면 어떻게 하겠습니까?",
           s:"",
           o:[
-            { t:"그래도 그 직무가 하고 싶다", w:{d:1,p:2,c:1} },
+            { t:"그래도 그 직무를 하고 싶다", w:{d:1,p:2,c:1} },
             { t:"대체 가능성이 낮은 직무로 지원을 바꾼다", w:{d:1,p:1,c:1} },
-            { t:"일단 붙는 곳에 간다", w:{d:0,p:0,c:0} },
-            { t:"대체되지 않는 부분이 무엇인지 공고에서 찾아본다", w:{d:3,p:2,c:2} }
+            { t:"일단 합격하는 곳으로 간다", w:{d:0,p:0,c:0} },
+            { t:"대체되지 않는 부분이 무엇인지 채용 공고에서 찾아본다", w:{d:3,p:2,c:2} }
           ]
         },
         {
-          k:"실무 경험",
-          t:"인턴·아르바이트에서 AI를 쓸 때 나의 위치는?",
+          k:"현장 경험",
+          t:"현장실습이나 아르바이트에서 AI를 쓸 때 내 위치는 무엇입니까?",
           s:"",
           o:[
-            { t:"시키는 일을 AI로 빨리 끝낸다", w:{d:1,p:0,c:1} },
-            { t:"AI가 못 하는 잔업(현장 확인, 사람 응대)을 맡는다", w:{d:2,p:2,c:2} },
-            { t:"AI 쓰는 법을 알려주는 역할을 한다", w:{d:1,p:1,c:1} },
-            { t:"AI 결과가 맞는지 검수하는 역할을 자원한다", w:{d:3,p:2,c:3} }
+            { t:"맡은 일을 AI로 빨리 끝낸다", w:{d:1,p:0,c:1} },
+            { t:"AI가 못 하는 일(현장 확인, 사람 응대)을 맡는다", w:{d:2,p:2,c:2} },
+            { t:"AI 쓰는 방법을 알려주는 역할을 한다", w:{d:1,p:1,c:1} },
+            { t:"AI 결과가 맞는지 확인하는 역할을 자원한다", w:{d:3,p:2,c:3} }
           ]
         },
         {
-          k:"채용 기준",
-          t:"공고에 '데이터 해석 역량 우대'가 적혀 있다면?",
+          k:"채용 공고",
+          t:"채용 공고에 '데이터 해석 능력 우대'가 적혀 있다면 어떻게 하겠습니까?",
           s:"",
           o:[
             { t:"자격증부터 딴다", w:{d:1,p:1,c:1} },
-            { t:"우대사항이니 크게 신경 쓰지 않는다", w:{d:0,p:0,c:0} },
-            { t:"면접에서 물을 질문을 예상해 준비한다", w:{d:1,p:2,c:1} },
-            { t:"내 전공 데이터로 분석 결과물 하나를 만든다", w:{d:3,p:2,c:2} }
+            { t:"우대 사항이니 크게 신경 쓰지 않는다", w:{d:0,p:0,c:0} },
+            { t:"면접에서 나올 질문을 예상해 준비한다", w:{d:1,p:2,c:1} },
+            { t:"내 전공 자료로 분석 결과물 하나를 만든다", w:{d:3,p:2,c:2} }
           ]
         },
         {
-          k:"학점 설계",
-          t:"3~4학년 전공 과목은 어떻게 짜나?",
+          k:"수강 설계",
+          t:"3~4학년 전공 과목은 어떻게 짜겠습니까?",
           s:"",
           o:[
             { t:"전공 필수 위주로 안전하게", w:{d:1,p:1,c:0} },
-            { t:"학점 잘 나오는 과목 위주로", w:{d:0,p:0,c:0} },
-            { t:"전공 심화 + 통계·데이터", w:{d:3,p:2,c:1} },
-            { t:"전공 + 법·경영 같은 인접 분야", w:{d:1,p:2,c:2} }
+            { t:"성적이 잘 나오는 과목 위주로", w:{d:0,p:0,c:0} },
+            { t:"전공 심화 + 통계·자료 분석", w:{d:3,p:2,c:1} },
+            { t:"전공 + 법·경영 같은 가까운 분야", w:{d:1,p:2,c:2} }
           ]
         },
         {
           k:"진로 준비",
-          t:"졸업까지 2년. 지금 가장 필요한 준비는?",
+          t:"졸업까지 2년 남았습니다. 지금 가장 필요한 준비는 무엇입니까?",
           s:"",
           o:[
-            { t:"자격증·어학점수 같은 스펙", w:{d:0,p:1,c:0} },
-            { t:"AI로 빠르게 만드는 능력", w:{d:1,p:1,c:0} },
+            { t:"자격증·어학 점수 같은 기본 요건", w:{d:0,p:1,c:0} },
+            { t:"AI로 빠르게 결과물을 만드는 능력", w:{d:1,p:1,c:0} },
             { t:"사람을 설득하고 관계를 만드는 능력", w:{d:1,p:3,c:2} },
             { t:"AI 결과를 판정하는 기준과 근거", w:{d:3,p:2,c:3} }
           ]
@@ -815,63 +935,66 @@
       name:"직장인 · 실무자",
       sub:"현 직무 방어 · 연봉 · 전환",
       summaryLabel:"직무 방어력",
-      majorQ:"현재 직무 분야는?",
-      majorSub:"부서 또는 하는 일.",
+      majorQ:"현재 직무 분야는 무엇입니까?",
+      majorSub:"부서 또는 하는 일을 고르십시오.",
       labels:[
         {n:"경영지원·회계·재무", s:"관리·결산"},
-        {n:"법무·행정·컴플라이언스", s:"규제·계약"},
-        {n:"IT·개발·데이터", s:"개발·운영"},
+        {n:"법무·행정·준법", s:"규제·계약"},
+        {n:"전산·개발·데이터", s:"개발·운영"},
         {n:"마케팅·콘텐츠·번역", s:"브랜드·홍보"},
-        {n:"의료·바이오·보건", s:"임상·규제"},
+        {n:"의료·생명공학·보건", s:"임상·규제"},
         {n:"생산·설비·품질", s:"제조·기술"},
-        {n:"HR·교육·상담", s:"인사·교육"},
-        {n:"디자인·건축·공간", s:"설계·시공"}
+        {n:"인사·교육·상담", s:"인사·교육"},
+        {n:"디자인·건축·공간", s:"설계·시공"},
+        {n:"일반 · 기타", s:"특정 전문분야 없음"}
       ],
       diag:[
-        "문서와 숫자로 끝나는 업무. 노출도가 가장 높은 축입니다. 연차가 낮을수록 먼저 사라집니다.",
+        "문서와 숫자로 끝나는 업무입니다. 대체 위험도가 가장 높은 영역입니다. 연차가 낮을수록 먼저 사라집니다.",
         "책임이 따라붙어 대체가 느립니다. 조사·초안 인력은 이미 줄었습니다.",
-        "AI가 코드와 스크립트를 씁니다. 주니어 업무가 먼저 줄었습니다. 설계와 장애 판단만 남습니다.",
-        "텍스트와 이미지로 끝나는 결과물. 노출도가 가장 높습니다. 기획과 최종 판단으로 못 올라가면 대체됩니다.",
+        "AI가 코드와 프로그램을 씁니다. 신입 업무가 먼저 줄었습니다. 설계와 장애 판단만 남습니다.",
+        "글과 이미지로 끝나는 결과물입니다. 대체 위험도가 가장 높습니다. 기획과 최종 판단으로 올라가지 못하면 대체됩니다.",
         "규제와 자격이 방어선입니다. 기록·정리·1차 대응은 이미 자동화됐습니다.",
-        "현장과 물리 제약이 방어선입니다. 문서·보고·도면 반복은 빠르게 줄었습니다.",
-        "문서와 1차 응대 비중이 커 중간 노출입니다. 평가·보상·노무 판단은 책임이 있어 남습니다.",
-        "시안 생산은 넘어갔습니다. 시공·법규·안전 책임은 현장에 남습니다."
+        "현장 업무와 물리적 제약이 방어선입니다. 문서·보고·도면 반복은 빠르게 줄었습니다.",
+        "문서와 1차 응대 비중이 커 위험도는 중간입니다. 평가·보상·노무 판단은 책임이 있어 남습니다.",
+        "디자인 초안 제작은 넘어갔습니다. 시공·법규·안전 책임은 현장에 남습니다.",
+        "부서가 정해지지 않았거나 여러 업무를 섞어 한다면 위험도는 중간으로 잡힙니다. 남는 것은 내 업무가 어떤 판단으로 끝나는지 아는 사람입니다."
       ],
       rx:[
-        "결산 자동화를 직접 설계하고 검증 지점을 맡으십시오. 그 자리가 남습니다.",
-        "조사·초안에서 손을 떼십시오. 계약·분쟁·규제로 옮기십시오.",
-        "코드 생산을 줄이고 설계·장애 판단으로 가십시오. AI 코드 리뷰 규칙을 만드십시오.",
-        "기획·검수·브랜드 판단으로 올라가십시오. 대행사 관리 경험을 붙이십시오.",
+        "결산 자동화를 직접 설계하고 확인 지점을 맡으십시오. 그 자리가 남습니다.",
+        "조사·초안에서 손을 떼십시오. 계약·분쟁·규제 쪽으로 옮기십시오.",
+        "코드 작성은 줄이고 설계·장애 판단으로 가십시오. AI 코드 검토 규칙을 만드십시오.",
+        "기획·검수·브랜드 판단으로 올라가십시오. 외주 업체 관리 경험을 더하십시오.",
         "기록은 AI로 넘기고 규제·임상 판단에 시간을 쓰십시오.",
-        "보고와 도면을 자동화하고 수율·품질·안전 판단으로 가십시오.",
+        "보고와 도면을 자동화하고 생산성·품질·안전 판단으로 가십시오.",
         "1차 응대와 자료 제작을 넘기고 평가·보상·노무를 맡으십시오.",
-        "시안에서 시공·법규·현장 관리로 옮기십시오. 책임 범위가 방어선입니다."
+        "디자인 초안에서 시공·법규·현장 관리로 옮기십시오. 책임 범위가 방어선입니다.",
+        "내 업무 중 판단으로 끝나는 일 세 가지를 적어 보십시오. 그 목록을 늘리는 쪽으로 일을 조정하십시오."
       ],
       weak:{
         d:"숫자로 말하지 못합니다. 내 업무 성과를 수치로 바꿔 이번 분기에 보고하십시오.",
-        p:"문제 정의가 약합니다. 과제를 받을 때 왜 하는지를 먼저 확인하십시오.",
-        c:"검증이 없습니다. 결재 전 확인 항목 세 개를 정해 두십시오."
+        p:"문제를 정의하는 힘이 약합니다. 일을 받을 때 왜 하는지를 먼저 확인하십시오.",
+        c:"확인 절차가 없습니다. 결재 전에 확인할 항목 세 개를 정해 두십시오."
       },
       band:{
-        hi:"안전한 자리입니다. 이 역량을 사내 문서와 교육으로 남기십시오.",
-        mid:"유지되지만 대체 여지가 있습니다. 검증·판단 업무를 공식 역할로 만드십시오.",
-        lo:"절반이 자동화 대상입니다. 1년 안에 옮길 자리를 정하십시오."
+        hi:"안전한 자리입니다. 이 능력을 사내 문서와 교육으로 남기십시오.",
+        mid:"유지되지만 대체될 여지가 있습니다. 확인·판단 업무를 공식 역할로 만드십시오.",
+        lo:"업무의 절반이 자동화 대상입니다. 1년 안에 옮길 자리를 정하십시오."
       },
       questions:[
         {
-          k:"위임과 검증",
-          t:"상사가 AI로 만든 보고서를 그대로 결재에 올리라고 한다.",
-          s:"마감은 오늘 오후입니다.",
+          k:"결재와 확인",
+          t:"상사가 AI로 만든 보고서를 그대로 결재에 올리라고 합니다. 마감은 오늘 오후입니다.",
+          s:"",
           o:[
             { t:"그대로 올린다. 시간이 없다", w:{d:0,p:0,c:0} },
             { t:"숫자와 출처만 확인해 올린다", w:{d:3,p:1,c:2} },
-            { t:"상사에게 어디까지 검증할지 먼저 묻는다", w:{d:1,p:3,c:1} },
+            { t:"상사에게 어디까지 확인할지 먼저 묻는다", w:{d:1,p:3,c:1} },
             { t:"내 이름이 걸리는 부분은 다시 쓴다", w:{d:1,p:2,c:3} }
           ]
         },
         {
-          k:"업무 구성",
-          t:"내 업무에서 AI가 대신할 수 있는 부분은?",
+          k:"업무 성격",
+          t:"내 업무에서 AI가 대신할 수 있는 부분은 어디입니까?",
           s:"",
           o:[
             { t:"문서·정리 위주라 대체 위험이 크다", w:{d:1,p:1,c:1} },
@@ -881,69 +1004,69 @@
           ]
         },
         {
-          k:"도메인 자산",
-          t:"우리 회사에서 '나만 아는 것'은?",
+          k:"업무 전문성",
+          t:"우리 회사에서 '나만 아는 것'은 무엇입니까?",
           s:"",
           o:[
             { t:"거의 없다. 매뉴얼에 다 있다", w:{d:0,p:0,c:0} },
             { t:"고객·거래처의 이력과 성격", w:{d:2,p:2,c:1} },
-            { t:"예외 처리 경험", w:{d:2,p:1,c:2} },
+            { t:"예외 상황을 처리한 경험", w:{d:2,p:1,c:2} },
             { t:"이 일이 왜 이렇게 돌아가는지에 대한 이해", w:{d:3,p:2,c:2} }
           ]
         },
         {
           k:"자동화 대응",
-          t:"내 업무 절반이 자동화된다면?",
+          t:"내 업무 절반이 자동화된다면 어떻게 하겠습니까?",
           s:"",
           o:[
-            { t:"남는 절반에서 더 잘한다", w:{d:1,p:1,c:1} },
-            { t:"다른 부서로 이동을 알아본다", w:{d:0,p:1,c:1} },
+            { t:"남은 절반에서 더 잘한다", w:{d:1,p:1,c:1} },
+            { t:"다른 부서로 옮기는 방법을 알아본다", w:{d:0,p:1,c:1} },
             { t:"자동화를 만드는 쪽으로 옮긴다", w:{d:2,p:3,c:1} },
-            { t:"자동화 결과를 검수하는 자리를 맡는다", w:{d:3,p:2,c:3} }
+            { t:"자동화 결과를 확인하는 자리를 맡는다", w:{d:3,p:2,c:3} }
           ]
         },
         {
           k:"성과 보고",
-          t:"성과 평가에서 AI 활용을 언급해야 한다면?",
+          t:"성과 평가에서 AI 활용을 말해야 한다면 어떻게 하겠습니까?",
           s:"",
           o:[
-            { t:"언급하지 않는다. 티 내면 손해다", w:{d:0,p:1,c:1} },
+            { t:"말하지 않는다. 드러나면 손해다", w:{d:0,p:1,c:1} },
             { t:"써서 빨라졌다고 말한다", w:{d:1,p:0,c:0} },
             { t:"AI로 줄인 시간을 다른 일에 쓴 결과를 말한다", w:{d:2,p:3,c:2} },
-            { t:"AI 결과를 검증해 사고를 막은 사례를 말한다", w:{d:2,p:1,c:3} }
+            { t:"AI 결과를 확인해 사고를 막은 사례를 말한다", w:{d:2,p:1,c:3} }
           ]
         },
         {
-          k:"전환 판단",
-          t:"지금 직무가 5년 뒤에도 남을지 판단하려면?",
+          k:"직무 전망",
+          t:"지금 하는 일이 5년 뒤에도 남을지 판단하려면 무엇을 보겠습니까?",
           s:"",
           o:[
-            { t:"업계 뉴스를 본다", w:{d:1,p:1,c:1} },
+            { t:"업계 기사를 본다", w:{d:1,p:1,c:1} },
             { t:"상사에게 물어본다", w:{d:0,p:1,c:0} },
-            { t:"채용 공고의 요구사항 변화를 몇 해치 비교한다", w:{d:3,p:2,c:2} },
-            { t:"우리 팀에서 실제로 사라진 업무 목록을 적어본다", w:{d:2,p:3,c:2} }
+            { t:"채용 공고의 요구 조건 변화를 여러 해 비교한다", w:{d:3,p:2,c:2} },
+            { t:"우리 팀에서 실제로 없어진 업무 목록을 적어본다", w:{d:2,p:3,c:2} }
           ]
         },
         {
           k:"회의 판단",
-          t:"회의 자료를 AI가 만들었는데, 결론이 내 생각과 다르다.",
-          s:"회의는 30분 뒤입니다.",
+          t:"회의 자료를 AI가 만들었는데 결론이 내 생각과 다릅니다. 회의는 30분 뒤입니다.",
+          s:"",
           o:[
-            { t:"결론을 그대로 따르고 반대는 안 한다", w:{d:0,p:0,c:0} },
+            { t:"결론을 그대로 따르고 반대하지 않는다", w:{d:0,p:0,c:0} },
             { t:"자료를 다시 만들게 한다", w:{d:1,p:1,c:1} },
-            { t:"왜 다른 결론이 났는지 근거를 뜯어본다", w:{d:3,p:2,c:3} },
+            { t:"왜 다른 결론이 나왔는지 근거를 뜯어본다", w:{d:3,p:2,c:3} },
             { t:"내 판단의 근거를 다시 정리해 회의에서 말한다", w:{d:1,p:3,c:2} }
           ]
         },
         {
-          k:"학습 투자",
-          t:"올해 배움에 쓸 시간이 100시간이라면?",
+          k:"배움에 쓸 시간",
+          t:"올해 배움에 쓸 시간이 100시간이라면 무엇에 쓰겠습니까?",
           s:"",
           o:[
             { t:"AI 도구 사용법", w:{d:0,p:1,c:0} },
-            { t:"내 도메인의 최신 규제·기술", w:{d:2,p:2,c:1} },
+            { t:"내 분야의 최신 규제·기술", w:{d:2,p:2,c:1} },
             { t:"사람 관리·협상·글쓰기", w:{d:1,p:2,c:2} },
-            { t:"데이터 분석·통계", w:{d:3,p:1,c:1} }
+            { t:"자료 분석·통계", w:{d:3,p:1,c:1} }
           ]
         }
       ]
@@ -954,131 +1077,134 @@
       id:"pro",
       no:"04",
       name:"전문직 · 사업가",
-      sub:"책임 · 판단 · 비즈니스 레버리지",
+      sub:"책임 · 판단 · 사업 확장력",
       summaryLabel:"사업 방어력",
-      majorQ:"사업·전문 분야는?",
-      majorSub:"주 수입이 나오는 영역.",
+      majorQ:"사업·전문 분야는 무엇입니까?",
+      majorSub:"주 수입이 나오는 분야를 고르십시오.",
       labels:[
-        {n:"경영·회계·컨설팅", s:"자문·자문료"},
+        {n:"경영·회계·경영자문", s:"진단·자문"},
         {n:"법률·세무·행정", s:"전문 자격"},
-        {n:"IT·소프트웨어 사업", s:"SaaS·개발"},
+        {n:"정보기술·소프트웨어 사업", s:"개발·운영"},
         {n:"콘텐츠·미디어·번역", s:"제작·유통"},
-        {n:"의료·바이오", s:"병의원·바이오"},
-        {n:"제조·엔지니어링", s:"수주·생산"},
-        {n:"교육·상담·HR", s:"학원·센터"},
-        {n:"디자인·건축·공간", s:"설계·시공"}
+        {n:"의료·생명공학", s:"병원·연구"},
+        {n:"제조·설비", s:"수주·생산"},
+        {n:"교육·상담·인사", s:"학원·센터"},
+        {n:"디자인·건축·공간", s:"설계·시공"},
+        {n:"일반 · 기타", s:"특정 전문분야 없음"}
       ],
       diag:[
-        "자문료는 판단과 책임에 붙습니다. 정형 리포트는 AI가 대신합니다. 서명만 사람 몫입니다.",
-        "자격이 방어선입니다. 조사와 서류에 쓰던 주니어 구조는 이미 바뀌었습니다.",
-        "AI가 개발 원가와 진입장벽을 함께 낮춥니다. 남는 것은 고객 관계와 운영 책임입니다.",
-        "원가가 무너지는 쪽과 유통을 쥔 쪽으로 갈립니다. 중간 생산만 하던 사업이 먼저 죽습니다.",
+        "자문료는 판단과 책임에 붙습니다. 정형 보고서는 AI가 대신합니다. 서명만 사람 몫입니다.",
+        "자격이 방어선입니다. 조사와 서류에 쓰던 신입 인력 구조는 이미 바뀌었습니다.",
+        "AI가 개발 원가와 진입 장벽을 함께 낮춥니다. 남는 것은 고객 관계와 운영 책임입니다.",
+        "원가가 무너지는 쪽과 유통을 쥔 쪽으로 갈립니다. 중간 제작만 하던 사업이 먼저 무너집니다.",
         "규제와 책임 구조가 두껍습니다. 행정·기록·1차 상담은 이미 AI 몫입니다.",
-        "물리 제약과 책임이 방어선입니다. 견적·도면·문서는 AI가 합니다.",
+        "물리적 제약과 책임이 방어선입니다. 견적·도면·문서는 AI가 합니다.",
         "콘텐츠 전달이 AI로 대체돼 원가 경쟁만 남았습니다. 관계와 성과 책임이 자리입니다.",
-        "설계·시공 책임이 방어선입니다. 시안과 도면 초안 인력은 이미 줄었습니다."
+        "설계·시공 책임이 방어선입니다. 디자인 초안과 도면 초안 인력은 이미 줄었습니다.",
+        "전문 분야가 하나로 정해지지 않았다면 위험도는 중간으로 잡힙니다. 사업은 결국 판단과 책임으로 값을 받으므로, 무엇으로 값을 받을지 먼저 정하는 것이 순서입니다."
       ],
       rx:[
-        "정형 리포트를 AI로 돌리고 판단·서명의 단가를 올리십시오. 자문 범위를 계약에 명시하십시오.",
+        "정형 보고서는 AI로 돌리고 판단과 서명의 값을 올리십시오. 자문 범위를 계약서에 적으십시오.",
         "서류 인력을 줄이고 분쟁·협상·책임 판단에 재배치하십시오. 자격을 상품으로 만드십시오.",
-        "원가 절감분을 가격이 아니라 운영 책임과 관계에 재투자하십시오. 신뢰만 남습니다.",
+        "줄어든 원가를 가격이 아니라 운영 책임과 관계에 다시 쓰십시오. 남는 것은 신뢰입니다.",
         "제작 단가로 경쟁하지 마십시오. 유통·기획·검수 권한을 쥐십시오.",
-        "행정과 기록을 AI로 돌리고 시술·판단·관계에 자원을 몰으십시오.",
+        "행정과 기록은 AI로 돌리고 시술·판단·관계에 자원을 모으십시오.",
         "견적·도면·문서는 AI로. 인력은 수주·납기·품질 책임에 두십시오.",
         "콘텐츠 전달은 AI로. 관계·성과 책임·맞춤 설계에 값을 매기십시오.",
-        "초안은 AI로. 인허가·시공·안전 책임을 상품으로 만드십시오."
+        "초안은 AI로. 인허가·시공·안전 책임을 상품으로 만드십시오.",
+        "지금 수입이 나오는 일 다섯 가지를 적고, 그중 AI가 대신할 수 있는 것을 표시하십시오. 표시되지 않은 일이 다음 사업의 중심입니다."
       ],
       weak:{
         d:"근거를 숫자로 남기지 않습니다. 결정마다 전제와 수치를 한 줄씩 적으십시오.",
-        p:"문제 정의가 약합니다. 고객의 요구와 실제 문제를 분리해 적으십시오.",
-        c:"반증이 없습니다. 반대 시나리오를 먼저 써 보고 정하십시오."
+        p:"문제를 정의하는 힘이 약합니다. 고객의 요구와 실제 문제를 나눠 적으십시오.",
+        c:"반대 검토가 없습니다. 반대 시나리오를 먼저 써 보고 정하십시오."
       },
       band:{
         hi:"판단과 책임이 이미 상품입니다. 줄어든 원가를 어디에 넣을지 정하십시오.",
-        mid:"책임 구조는 있습니다. 판정 기준을 문서로 만들어 자산으로 만드십시오.",
+        mid:"책임 구조는 있습니다. 판정 기준을 문서로 만들어 남기십시오.",
         lo:"AI가 가장 쉽게 들어오는 수익 구조입니다. 정형 업무를 줄이고 책임·관계로 옮기십시오."
       },
       questions:[
         {
-          k:"지불 이유",
-          t:"고객이 나에게 돈을 내는 이유는?",
+          k:"값을 받는 이유",
+          t:"고객이 나에게 돈을 내는 이유는 무엇입니까?",
           s:"",
           o:[
             { t:"정해진 서류·절차를 대신 처리해 주기 때문", w:{d:0,p:1,c:0} },
-            { t:"최종 판단과 책임을 져 주기 때문", w:{d:1,p:2,c:3} },
+            { t:"최종 판단과 책임을 맡아 주기 때문", w:{d:1,p:2,c:3} },
             { t:"우리 업계 사정을 알아서 맞춰 주기 때문", w:{d:2,p:2,c:2} },
             { t:"문제를 다시 정의해 주기 때문", w:{d:2,p:3,c:2} }
           ]
         },
         {
-          k:"주니어 활용",
-          t:"주니어가 하던 조사·초안 업무를 AI로 돌린다면?",
+          k:"신입 직원 활용",
+          t:"신입 직원이 하던 조사·초안 업무를 AI로 돌린다면 어떻게 하겠습니까?",
           s:"인건비와 판단 훈련이 함께 걸립니다.",
           o:[
-            { t:"바로 줄인다. 원가가 준다", w:{d:1,p:1,c:0} },
-            { t:"일단 반년 돌려 보고 판단한다", w:{d:2,p:1,c:1} },
+            { t:"바로 줄인다. 원가가 줄어든다", w:{d:1,p:1,c:0} },
+            { t:"반년쯤 돌려 보고 판단한다", w:{d:2,p:1,c:1} },
             { t:"줄이지 않는다. 판단 훈련이 사라진다", w:{d:2,p:2,c:3} },
-            { t:"줄이되, 주니어는 검증·대면으로 돌린다", w:{d:2,p:3,c:2} }
+            { t:"줄이되, 신입은 확인·대면 업무로 돌린다", w:{d:2,p:3,c:2} }
           ]
         },
         {
-          k:"레버리지",
-          t:"AI를 우리 사업에 붙인다면 어디부터?",
-          s:"예산은 한 곳에만 씁니다.",
+          k:"사업 확장",
+          t:"AI를 우리 사업에 붙인다면 어디부터 하겠습니까? 예산은 한 곳에만 씁니다.",
+          s:"",
           o:[
-            { t:"원가가 큰 반복 업무", w:{d:1,p:1,c:0} },
+            { t:"원가가 많이 드는 반복 업무", w:{d:1,p:1,c:0} },
             { t:"일단 다 붙여 보고 줄인다", w:{d:0,p:1,c:1} },
-            { t:"고객 응대의 1차 창구", w:{d:1,p:1,c:2} },
-            { t:"내 판단이 필요한 업무의 자료 준비", w:{d:2,p:3,c:1} }
+            { t:"고객 응대의 첫 창구", w:{d:1,p:1,c:2} },
+            { t:"내 판단에 필요한 자료 준비", w:{d:2,p:3,c:1} }
           ]
         },
         {
           k:"책임",
-          t:"AI가 낸 판단이 틀려 손해가 났다. 책임은?",
-          s:"결과는 이미 고객에게 갔습니다.",
+          t:"AI가 낸 판단이 틀려 손해가 났습니다. 결과는 이미 고객에게 갔습니다. 책임은 누구에게 있습니까?",
+          s:"",
           o:[
             { t:"도구 탓이니 설명하고 만회한다", w:{d:1,p:1,c:1} },
-            { t:"보험·계약으로 옮긴다", w:{d:1,p:1,c:1} },
-            { t:"내가 검증하지 않은 책임이다. 내가 진다", w:{d:2,p:1,c:3} },
-            { t:"검증 절차를 새로 만든다", w:{d:2,p:3,c:2} }
+            { t:"보험이나 계약으로 옮긴다", w:{d:1,p:1,c:1} },
+            { t:"내가 확인하지 않은 책임이다. 내가 진다", w:{d:2,p:1,c:3} },
+            { t:"확인 절차를 새로 만든다", w:{d:2,p:3,c:2} }
           ]
         },
         {
           k:"가격",
-          t:"같은 결과물을 AI가 10분에 만든다면 가격은?",
-          s:"경쟁사도 같은 도구를 씁니다.",
+          t:"같은 결과물을 AI가 10분에 만듭니다. 경쟁사도 같은 도구를 씁니다. 가격은 어떻게 하겠습니까?",
+          s:"",
           o:[
             { t:"원가가 줄었으니 낮춘다", w:{d:1,p:0,c:0} },
-            { t:"경쟁사 눈치를 본다", w:{d:0,p:1,c:1} },
+            { t:"경쟁사 가격을 보고 정한다", w:{d:0,p:1,c:1} },
             { t:"결과가 같으면 가격도 같다", w:{d:1,p:1,c:2} },
             { t:"속도와 책임을 값으로 다시 매긴다", w:{d:2,p:3,c:1} }
           ]
         },
         {
-          k:"관계",
-          t:"단골이 'AI로 하면 싸지 않냐'고 묻는다.",
-          s:"거절하면 끊길 수 있는 고객입니다.",
+          k:"단골 고객",
+          t:"단골 고객이 'AI로 하면 싸지 않냐'고 묻습니다. 거절하면 거래가 끊길 수 있는 고객입니다.",
+          s:"",
           o:[
-            { t:"그렇다고 답하고 인하한다", w:{d:0,p:0,c:0} },
+            { t:"그렇다고 답하고 가격을 낮춘다", w:{d:0,p:0,c:0} },
             { t:"다른 곳과 비교해 보라고 한다", w:{d:1,p:1,c:1} },
             { t:"어디까지 AI가 하고 어디부터 내가 하는지 설명한다", w:{d:1,p:3,c:2} },
-            { t:"값이 아니라 결과로 비교해 달라고 한다", w:{d:2,p:2,c:2} }
+            { t:"가격이 아니라 결과로 비교해 달라고 한다", w:{d:2,p:2,c:2} }
           ]
         },
         {
           k:"채용 판단",
-          t:"AI를 잘 쓰는 사람과 판단이 좋은 사람, 한 명을 뽑는다면?",
-          s:"한 명만 뽑을 수 있습니다.",
+          t:"AI를 잘 쓰는 사람과 판단이 좋은 사람 중 한 명만 뽑을 수 있습니다. 누구를 뽑겠습니까?",
+          s:"",
           o:[
             { t:"AI를 잘 쓰는 사람", w:{d:1,p:0,c:0} },
             { t:"당장 급한 쪽", w:{d:0,p:1,c:0} },
             { t:"판단이 좋은 사람", w:{d:1,p:2,c:2} },
-            { t:"둘을 구분해 둘 다 뽑을 구조를 만든다", w:{d:2,p:3,c:2} }
+            { t:"둘을 나눠 둘 다 뽑을 구조를 만든다", w:{d:2,p:3,c:2} }
           ]
         },
         {
           k:"시장 판단",
-          t:"AI 때문에 시장이 바뀐다는 기사를 읽었다면?",
+          t:"AI 때문에 시장이 바뀐다는 기사를 읽었다면 어떻게 하겠습니까?",
           s:"",
           o:[
             { t:"기사 요약만 본다", w:{d:0,p:0,c:0} },
@@ -1118,6 +1244,7 @@
     [introEl, quizEl, resultEl].forEach(function(s){ s.classList.remove("is-active"); });
     el.classList.add("is-active");
     el.scrollTop = 0;
+    setStars(el === introEl);
   }
   function toast(msg){
     var t = $("toast");
@@ -1174,7 +1301,7 @@
     quizEl.scrollTop = 0;
 
     if(state.step === 0){
-      kicker.innerHTML = 'STEP 01 <span class="tag">분야</span>';
+      kicker.innerHTML = '문항 01 <span class="tag">분야</span>';
       $("q-title").textContent = P.majorQ;
       $("q-sub").textContent = P.majorSub;
       $("q-sub").style.display = "";
@@ -1197,7 +1324,7 @@
     }
 
     var q = P.questions[state.step - 1];
-    kicker.innerHTML = 'STEP 0' + (state.step + 1) + ' <span class="tag">' + q.k + '</span>';
+    kicker.innerHTML = '문항 0' + (state.step + 1) + ' <span class="tag">' + q.k + '</span>';
     $("q-title").textContent = q.t;
     $("q-sub").textContent = q.s || "";
     $("q-sub").style.display = q.s ? "" : "none";
@@ -1207,7 +1334,7 @@
       var b = document.createElement("button");
       b.type = "button";
       b.className = "opt" + (picked === i ? " pick" : "");
-      b.innerHTML = '<span class="opt-key">' + LETTERS[i] + '</span><span class="opt-text">' + o.t + '</span>';
+      b.innerHTML = '<span class="opt-key">' + LETTERS[i] + '</span><span class="opt-txt">' + o.t + '</span>';
       b.addEventListener("click", function(){
         if(opts.dataset.busy) return;
         opts.dataset.busy = "1";
@@ -1227,7 +1354,7 @@
     });
 
     $("quiz-foot").textContent = state.step === TOTAL_STEPS - 1
-      ? "고르면 리포트가 나옵니다."
+      ? "고르면 진단서가 나옵니다."
       : (state.step === 1 ? "정답은 없습니다. 습관대로 고르십시오." : "");
   }
 
@@ -1279,31 +1406,31 @@
   }
 
   function band(ex){
-    if(ex >= 75) return { key:"high", label:"노출 높음", cls:"bd-high" };
-    if(ex >= 60) return { key:"mid", label:"노출 중상", cls:"bd-mid" };
-    if(ex >= 50) return { key:"mid", label:"노출 중간", cls:"bd-mid" };
-    return { key:"low", label:"노출 낮음", cls:"bd-low" };
+    if(ex >= 75) return { key:"high", label:"위험 높음", cls:"bd-high" };
+    if(ex >= 60) return { key:"mid", label:"위험 다소 높음", cls:"bd-mid" };
+    if(ex >= 50) return { key:"mid", label:"위험 보통", cls:"bd-mid" };
+    return { key:"low", label:"위험 낮음", cls:"bd-low" };
   }
 
   function grade(score){
     if(score >= 88) return { g:"S", lv:"최상위 방어", cls:"b-gold",
-      head:"AI를 하청으로 부립니다",
+      head:"AI는 도구, 판단은 내 몫입니다",
       cold:"판단과 책임의 길목을 쥐었습니다. 여기서는 AI가 대체 논의의 대상이 아닙니다." };
     if(score >= 80) return { g:"A", lv:"방어 안정", cls:"b-gold",
       head:"방어선은 있지만, 아직 증명 전입니다",
-      cold:"축 하나는 이미 섰습니다. 사례로 남기지 않으면 다음 평가에서 '비슷한 사람'이 됩니다." };
+      cold:"한 영역은 이미 강합니다. 사례로 남기지 않으면 다음 평가에서 '비슷한 사람'이 됩니다." };
     if(score >= 72) return { g:"B+", lv:"균형", cls:"b-emerald",
       head:"흔한 상위권입니다",
-      cold:"균형은 잡혔지만 압도하는 축이 없습니다. 가장 흔한 자리이고, 가격을 가장 먼저 양보합니다." };
+      cold:"균형은 잡혔지만 압도하는 영역이 없습니다. 임금 협상에서 가장 먼저 물러서는 자리입니다." };
     if(score >= 64) return { g:"B", lv:"보완 필요", cls:"b-amber",
       head:"연봉 협상력이 깎이는 구간입니다",
-      cold:"대체되지는 않습니다. 대신 대체 가능성이 늘 상대의 근거가 됩니다. 상위 20%와의 격차가 여기서 벌어집니다." };
+      cold:"대체되지는 않습니다. 다만 대체 가능성이 늘 상대의 근거가 되어 협상력이 깎입니다." };
     if(score >= 56) return { g:"C+", lv:"경계", cls:"b-amber",
-      head:"경계선입니다. 선택지가 줄어드는 중",
-      cold:"지금 하는 일을 더 싸게 처리할 방법이 이미 있습니다. 1년이 지나면 고를 수 있는 자리부터 줄어듭니다." };
+      head:"경계선입니다. 선택지가 줄어듭니다",
+      cold:"지금 하는 일을 더 싸게 처리할 방법이 이미 있습니다. 1년이 지나면 고를 자리가 줄어듭니다." };
     return { g:"C", lv:"재설계", cls:"b-crimson",
       head:"AI가 가장 먼저 대체하는 구간입니다",
-      cold:"도구를 다루는 척하지만 실제로는 하청에 밀리고 있습니다. 방향이 같으면 스펙을 더 쌓아도 결과는 같습니다." };
+      cold:"AI를 쓰는 것처럼 보이지만, 실제로는 AI가 만든 결과에 밀리고 있습니다." };
   }
 
   function code(){
@@ -1325,33 +1452,49 @@
     return "f-low";
   }
 
-  function row(name, val, base){
+  /* ================= result ================= */
+  var TICKS = [
+    { g:"C",  at:35 }, { g:"C+", at:56 }, { g:"B", at:64 },
+    { g:"B+", at:72 }, { g:"A",  at:80 }, { g:"S", at:88 }
+  ];
+
+  function axisRow(name, val, base){
     var delta = val - base;
-    var sign = delta >= 0 ? "▲ " : "▼ ";
-    return ''
-      + '<div class="bar-row">'
-      +   '<div class="bar-head"><span class="bar-name">' + name + '</span>'
-      +     '<span class="bar-val serif">' + val + '<i>/100</i></span></div>'
-      +   '<div class="bar-track">'
-      +     '<div class="bar-fill ' + barColor(val, base) + '" style="width:0%"></div>'
-      +     '<div class="bar-base" style="left:' + base + '%"></div>'
-      +   '</div>'
-      +   '<div class="bar-note"><span>한경협 기준 ' + base.toFixed(1) + '</span>'
-      +     '<span class="' + (delta >= 0 ? 'up' : 'down') + '">' + sign + Math.abs(delta).toFixed(1) + '</span></div>'
+    return '<div class="axis-row">'
+      +   '<span class="axis-name">' + name + '</span>'
+      +   '<span class="axis-track"><span class="axis-fill ' + barColor(val, base) + '" style="width:0%"></span>'
+      +     '<span class="axis-base" style="left:' + base + '%"></span></span>'
+      +   '<span class="axis-val">' + val + '</span>'
       + '</div>';
   }
 
-  /* ================= result ================= */
+  function blockHead(no, title, note){
+    return '<div class="block-head"><span class="block-no">' + no + '</span>'
+      + '<h2 class="block-title">' + title + '</h2>'
+      + '<span class="block-note">' + note + '</span></div>';
+  }
+
+  function openSheet(){
+    var s = $("sheet");
+    s.classList.add("open");
+    s.setAttribute("aria-hidden","false");
+    $("sheet-body").scrollTop = 0;
+  }
+  function closeSheet(){
+    var s = $("sheet");
+    s.classList.remove("open");
+    s.setAttribute("aria-hidden","true");
+  }
+
   function finish(){
     var P = PERSONAS[state.persona];
     var lab = P.labels[state.major];
     var r = compute();
     var g = grade(r.score), b = band(r.exp);
     var rc = code();
-    var circ = 2 * Math.PI * 42;
-    var offset = circ * (1 - r.score / 100);
 
     var gap = r.avg - BENCH.p;
+    var knob = Math.max(2, Math.min(98, r.score));
 
     /* 점수 산출 내역 */
     var COMP_MAX = 60 * 0.68, DEF_MAX = 60 * 0.32;
@@ -1364,15 +1507,15 @@
     var basisHtml = ''
       + '<div class="basis">'
       +   '<div class="bs-row"><span class="bs-k">기본점</span><span class="bs-v">' + (38).toFixed(1) + '</span></div>'
-      +   '<div class="bs-row"><span class="bs-k">역량 3축<i>가중 68%</i></span><span class="bs-v">' + compPts.toFixed(1) + '</span></div>'
+      +   '<div class="bs-row"><span class="bs-k">역량 3개 영역<i>반영 비중 68%</i></span><span class="bs-v">' + compPts.toFixed(1) + '</span></div>'
       +   '<div class="bs-sub">데이터 ' + axisPts(r.dim.d).toFixed(1)
-      +     ' · 문제정의 ' + axisPts(r.dim.p).toFixed(1)
-      +     ' · 비판적 사고 ' + axisPts(r.dim.c).toFixed(1) + '</div>'
-      +   '<div class="bs-row"><span class="bs-k">계열 노출 방어<i>가중 32%</i></span><span class="bs-v">' + defPts.toFixed(1) + '</span></div>'
-      +   '<div class="bs-sub">노출도 ' + r.exp + '/100 → 방어 ' + (100 - r.exp) + '/100 환산</div>'
+      +     ' · 문제 해결 ' + axisPts(r.dim.p).toFixed(1)
+      +     ' · 비판적 판단 ' + axisPts(r.dim.c).toFixed(1) + '</div>'
+      +   '<div class="bs-row"><span class="bs-k">계열 대체 위험 반영<i>비중 32%</i></span><span class="bs-v">' + defPts.toFixed(1) + '</span></div>'
+      +   '<div class="bs-sub">대체 위험도 ' + r.exp + '/100 → 안전도 ' + (100 - r.exp) + '/100으로 계산</div>'
       +   '<div class="bs-row bs-sum"><span class="bs-k">합계</span><span class="bs-v">' + rawTotal.toFixed(1) + ' → ' + r.score + '점</span></div>'
       + '</div>'
-      + '<p class="bs-note">8문항은 신분별로 다릅니다. 노출도는 자체 산정, 점수는 35~97 보정.</p>';
+      + '<p class="bs-note">8문항은 상황별로 다릅니다. 대체 위험도는 자체 평가, 점수는 35~97점 범위로 조정합니다.</p>';
 
     var gradeHtml = BANDS.map(function(x){
       var now = x.g === g.g;
@@ -1393,103 +1536,114 @@
       return '<li><span class="rx-tag">' + x.tag + '</span><p>' + x.body + '</p></li>';
     }).join("");
 
+    /* 등급 눈금 */
+    var tickHtml = TICKS.map(function(t){
+      return '<span class="gauge-tick" style="left:' + t.at + '%"></span>';
+    }).join("");
+    var scaleHtml = TICKS.map(function(t){
+      var now = t.g === g.g;
+      return '<span class="' + (now ? 'now' : '') + '" style="left:' + t.at + '%">' + t.g + '</span>';
+    }).join("");
+
     var html = ''
       + '<div class="rep-head">'
-      +   '<span class="rep-brand">AI Defense Report</span>'
+      +   '<span class="rep-brand">AI 방어력 진단서</span>'
       +   '<span class="rep-no">' + today() + ' · ' + rc + '</span>'
       + '</div>'
 
-      + '<div class="score-card">'
-      +   '<div class="score-top">'
-      +     '<div class="gauge">'
-      +     '<svg viewBox="0 0 96 96">'
-      +       '<defs><linearGradient id="gaugeGrad" x1="0" y1="0" x2="1" y2="1">'
-      +         '<stop offset="0" stop-color="#57C4A5"/><stop offset=".55" stop-color="#C6A667"/><stop offset="1" stop-color="#EFDCB0"/>'
-      +       '</linearGradient></defs>'
-      +       '<circle class="gauge-track" cx="48" cy="48" r="42"/>'
-      +       '<circle class="gauge-arc" id="gaugeArc" cx="48" cy="48" r="42" stroke-dasharray="' + circ.toFixed(1) + '" stroke-dashoffset="' + circ.toFixed(1) + '" data-off="' + offset.toFixed(1) + '"/>'
-      +     '</svg>'
-      +     '<div class="gauge-core"><span class="gauge-num serif">' + r.score + '</span><span class="gauge-den">/ 100</span></div>'
-      +   '</div>'
-      +   '<div class="score-side">'
-      +     '<div class="badge-row">'
-      +       '<span class="badge ' + g.cls + '">' + g.g + '</span>'
+      + '<div class="hero">'
+      +   '<div class="hero-tags">'
+      +     '<span class="badge badge-lg ' + g.cls + '">' + g.g + '</span>'
+      +     '<div class="hero-pills">'
       +       '<span class="badge-lv">' + g.lv + '</span>'
       +       '<span class="persona-pill">' + P.name + '</span>'
       +     '</div>'
-      +     '<p class="score-major">' + lab.n + ' · ' + P.summaryLabel + ' 종합</p>'
       +   '</div>'
+      +   '<div class="hero-score"><span class="huge-score">' + r.score + '</span><span class="huge-den">/ 100</span></div>'
+      +   '<div class="gauge">'
+      +     tickHtml
+      +     '<div class="gauge-fill" id="gaugeFill"></div>'
+      +     '<div class="gauge-knob" id="gaugeKnob"></div>'
       +   '</div>'
-      +   '<h1 class="score-head">' + g.head + '</h1>'
+      +   '<div class="gauge-scale">' + scaleHtml + '</div>'
+      +   '<div class="gauge-note"><span>한국경제인협회 기준 73.2 · 세 영역 평균 ' + r.avg.toFixed(1) + '</span>'
+      +     '<span class="' + (gap >= 0 ? 'up' : 'down') + '">' + (gap >= 0 ? '▲ ' : '▼ ') + Math.abs(gap).toFixed(1) + '</span></div>'
+      +   '<h1 class="hero-head">' + g.head + '</h1>'
+      +   '<p class="hero-core">' + g.cold + '</p>'
+      +   '<p class="hero-major">' + lab.n + ' 기준 · ' + P.summaryLabel + ' 종합</p>'
       + '</div>'
 
-      + '<div class="verdict">'
-      +   '<p>' + g.cold + '</p>'
-      +   '<p>평균 <b>' + r.avg.toFixed(1) + '</b>. 기준선 73.2'
-      +     (gap >= 0 ? '보다 ' + Math.abs(gap).toFixed(1) + ' 위' : '보다 ' + Math.abs(gap).toFixed(1) + ' 아래')
-      +     '. 강한 축은 <b>' + AXIS_NAME[r.best] + '</b>, 빈 축은 <b>' + AXIS_NAME[r.worst] + '</b>.</p>'
+      + '<div class="axis">'
+      +   '<div class="axis-head"><span class="axis-title">핵심 역량 3가지</span><span class="axis-src">한국경제인협회 기준</span></div>'
+      +   axisRow("데이터 이해력", r.dim.d, BENCH.d)
+      +   axisRow("문제 해결력", r.dim.p, BENCH.p)
+      +   axisRow("비판적 판단력", r.dim.c, BENCH.c)
+      +   '<p class="axis-foot">가장 강한 영역 <b>' + AXIS_NAME[r.best] + '</b> · 부족한 영역 <b>' + AXIS_NAME[r.worst] + '</b></p>'
       + '</div>'
 
-      + '<section class="block">'
-      +   '<div class="block-head"><span class="block-no">01</span><h2 class="block-title">한경협 3대 핵심 역량</h2><span class="block-note">2026.11</span></div>'
-      +   row("데이터 해석력", r.dim.d, BENCH.d)
-      +   row("문제정의력", r.dim.p, BENCH.p)
-      +   row("비판적 사고력", r.dim.c, BENCH.c)
-      +   '<div class="bench-note"><span class="ln"></span>세로선 = 기업이 꼽은 요구 점수</div>'
-      + '</section>'
-
-      + '<section class="block">'
-      +   '<div class="block-head"><span class="block-no">02</span><h2 class="block-title">팩트 진단 · ' + P.name + '</h2><span class="block-note">Dallas Fed</span></div>'
-      +   '<div class="quote">'
-      +     '<p>“AI 노출도가 10%p 높은 전공일수록, 챗GPT 공개 뒤 첫해 소득이 10% 낮았다. 같은 전공의 석사 진학도 이 하락을 상쇄하지 못했다.”</p>'
-      +     '<span>Dallas Fed WP2642 · 2026.11.24</span>'
-      +   '</div>'
-      +   '<div class="expo">'
-      +     '<span class="expo-k">본 앱 산정 · 계열 AI 노출도</span>'
-      +     '<span class="expo-v"><b>' + r.exp + '</b><i>/100</i><span class="expo-band ' + b.cls + '">' + b.label + '</span></span>'
-      +   '</div>'
-      +   '<p class="diag">' + P.diag[state.major] + '</p>'
-      + '</section>'
-
-      + '<section class="block">'
-      +   '<div class="block-head"><span class="block-no">03</span><h2 class="block-title">점수 산출 기준</h2><span class="block-note">100점 환산</span></div>'
-      +   basisHtml
-      + '</section>'
-
-      + '<section class="block">'
-      +   '<div class="block-head"><span class="block-no">04</span><h2 class="block-title">등급 구간과 의미</h2><span class="block-note">종합 점수</span></div>'
-      +   '<div class="gt">' + gradeHtml + '</div>'
-      + '</section>'
-
-      + '<section class="block">'
-      +   '<div class="block-head"><span class="block-no">05</span><h2 class="block-title">맞춤 처방 3가지</h2><span class="block-note">' + P.name + ' · ' + lab.n + '</span></div>'
-      +   '<ol class="rx">' + rxHtml + '</ol>'
-      + '</section>'
+      + '<button class="detail-btn" id="btn-detail" type="button"><span>진단 기준 · 맞춤 처방 자세히 보기</span><span class="arw" aria-hidden="true">▾</span></button>'
 
       + '<div class="actions">'
       +   '<button class="cta" id="btn-share" type="button"><span>결과 공유하기</span><span class="arw" aria-hidden="true">↗</span></button>'
       +   '<a class="btn-outline" href="https://m.blog.naver.com/sileolee" target="_blank" rel="noopener">바다정원 칼럼 보러가기</a>'
-      +   '<button class="btn-ghost" id="btn-retry" type="button">신분 바꿔 다시 하기</button>'
+      +   '<button class="btn-ghost" id="btn-retry" type="button">다시 테스트하기</button>'
       + '</div>'
 
       + '<div class="result-foot">'
       +   '<span class="creator">Creator · <b>바다정원</b></span>'
-      +   '<span class="src-mini">Dallas Fed WP2642(2026.11.24) · 한국경제인협회(2026.11.10). 노출도와 역량 점수는 자체 산정.</span>'
+      +   '<span class="src-mini">출처 · 댈러스 연방준비은행 연구보고서(2026.11.24) · 한국경제인협회 조사(2026.11.10). 대체 위험도와 역량 점수는 자체 평가.</span>'
       + '</div>';
 
     $("result-body").innerHTML = html;
+
+    /* 상세 시트 내용 */
+    var sheetHtml = ''
+      + '<section class="block">'
+      +   blockHead("01", "연구 결과로 본 사실", "2026.11")
+      +   '<div class="quote">'
+      +     '<p>“AI의 영향이 10%p 더 큰 전공일수록, 챗GPT가 공개된 뒤 첫해 소득이 10% 낮았다. 같은 전공의 대학원 진학도 이 하락을 막지 못했다.”</p>'
+      +     '<span>댈러스 연방준비은행 연구보고서 · 2026.11.24</span>'
+      +   '</div>'
+      +   '<div class="expo">'
+      +     '<span class="expo-k">이 테스트 기준 · 계열 AI 대체 위험도</span>'
+      +     '<span class="expo-v"><b>' + r.exp + '</b><i>/100</i><span class="expo-band ' + b.cls + '">' + b.label + '</span></span>'
+      +   '</div>'
+      +   '<p class="diag">' + P.diag[state.major] + '</p>'
+      + '</section>'
+      + '<section class="block">'
+      +   blockHead("02", "점수 산출 기준", "100점 기준")
+      +   basisHtml
+      + '</section>'
+      + '<section class="block">'
+      +   blockHead("03", "등급 구간과 의미", "종합 점수")
+      +   '<div class="gt">' + gradeHtml + '</div>'
+      + '</section>'
+      + '<section class="block">'
+      +   blockHead("04", "맞춤 처방 3가지", lab.n)
+      +   '<ol class="rx">' + rxHtml + '</ol>'
+      + '</section>'
+      + '<p class="sheet-foot">출처 · 댈러스 연방준비은행 연구보고서(2026.11.24), 한국경제인협회 조사(2026.11.10). 계열 대체 위험도와 역량 점수는 자체 평가이며 진단을 돕기 위한 참고 자료입니다.</p>';
+
+    $("sheet-title").textContent = "진단 기준 · 맞춤 처방";
+    $("sheet-sub").textContent = g.g + " · " + r.score + "/100 · " + P.name;
+    $("sheet-body").innerHTML = sheetHtml;
+
     show(resultEl);
 
     setTimeout(function(){
-      var arc = document.getElementById("gaugeArc");
-      if(arc) arc.style.strokeDashoffset = arc.dataset.off;
-      var fills = document.querySelectorAll(".bar-fill");
+      var fill = document.getElementById("gaugeFill");
+      var kn = document.getElementById("gaugeKnob");
+      if(fill) fill.style.width = r.score + "%";
+      if(kn) kn.style.left = knob + "%";
+      var fills = document.querySelectorAll(".axis-fill");
       var vals = [r.dim.d, r.dim.p, r.dim.c];
       for(var i=0;i<fills.length;i++){ fills[i].style.width = vals[i] + "%"; }
-    }, 60);
+    }, 70);
 
     $("btn-share").addEventListener("click", function(){ share(r, g, rc); });
+    $("btn-detail").addEventListener("click", openSheet);
     $("btn-retry").addEventListener("click", function(){
+      closeSheet();
       state = { persona:-1, step:0, major:-1, answers:[] };
       show(introEl);
     });
@@ -1510,9 +1664,9 @@
     var text = P.name + " · " + lab.n + "\n"
       + "AI 방어력 " + r.score + "/100 " + g.g + " (" + rc + ")\n"
       + P.band[r.bandKey] + "\n"
-      + "댈러스 연은 WP2642 · 한국경제인협회 기반 진단";
+      + "댈러스 연방준비은행 연구보고서 · 한국경제인협회 조사 기반 진단";
     var url = shareUrl();
-    var title = "전공·커리어 AI 방어력 테스트";
+    var title = "전공·진로 AI 방어력 테스트";
     if(navigator.share){
       navigator.share({ title:title, text:text, url:url })
         .catch(function(err){
@@ -1524,8 +1678,25 @@
     }
   }
 
-  function copy(t){
-    var done = function(){ toast("결과를 복사했습니다. 붙여넣기 하십시오."); };
+  function shareIntro(){
+    var text = "전공·진로 AI 방어력 테스트\n"
+      + "내 상황을 고르면 8문항, 2분. 댈러스 연방준비은행 연구보고서 · 한국경제인협회 조사 기반\n"
+      + "내 자리는 AI 앞에서 얼마나 버티는가";
+    var url = shareUrl();
+    var title = "전공·진로 AI 방어력 테스트 | 바다정원";
+    if(navigator.share){
+      navigator.share({ title:title, text:text, url:url })
+        .catch(function(err){
+          if(err && err.name === "AbortError") return;
+          copy(text + "\n" + url, "링크와 소개 문구를 복사했습니다. 붙여넣기 하십시오.");
+        });
+    } else {
+      copy(text + "\n" + url, "링크와 소개 문구를 복사했습니다. 붙여넣기 하십시오.");
+    }
+  }
+
+  function copy(t, msg){
+    var done = function(){ toast(msg || "결과를 복사했습니다. 붙여넣기 하십시오."); };
     if(navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(t).then(done).catch(function(){ legacyCopy(t, done); });
     } else {
@@ -1546,7 +1717,198 @@
     document.body.removeChild(ta);
   }
 
+  /* ================= starfield ================= */
+  var starCanvas = $("starfield"), starCtx = null, stars = [], starRAF = 0;
+  var starW = 0, starH = 0, starLast = 0, starStreak = null, starNextStreak = 0;
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function resizeStars(){
+    if(!starCanvas || !starCtx) return;
+    starW = starCanvas.clientWidth || 360;
+    starH = starCanvas.clientHeight || 640;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    starCanvas.width = Math.round(starW * dpr);
+    starCanvas.height = Math.round(starH * dpr);
+    starCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var n = Math.round(Math.min(reduceMotion ? 40 : 104, Math.max(38, (starW * starH) / 5200)));
+    stars = [];
+    for(var i = 0; i < n; i++){
+      stars.push({
+        x: Math.random() * starW,
+        y: Math.random() * starH,
+        r: 0.4 + Math.random() * (reduceMotion ? 1.1 : 1.5),
+        a: 0.09 + Math.random() * 0.42,
+        tw: 0.3 + Math.random() * 0.9,
+        ph: Math.random() * Math.PI * 2,
+        vy: -(0.03 + Math.random() * 0.10),
+        vx: (Math.random() - 0.5) * 0.05,
+        gold: Math.random() < 0.5
+      });
+    }
+  }
+
+  function drawStars(now){
+    starRAF = 0;
+    if(!starCtx) return;
+    var t = now / 1000;
+    starCtx.clearRect(0, 0, starW, starH);
+
+    for(var i = 0; i < stars.length; i++){
+      var st = stars[i];
+      st.x += st.vx; st.y += st.vy;
+      if(st.y < -6){ st.y = starH + 6; st.x = Math.random() * starW; }
+      if(st.x < -6) st.x = starW + 6;
+      if(st.x > starW + 6) st.x = -6;
+      var tw = 0.55 + 0.45 * Math.sin(t * st.tw + st.ph);
+      var alpha = st.a * tw;
+      starCtx.beginPath();
+      starCtx.fillStyle = st.gold
+        ? "rgba(231,210,161," + alpha.toFixed(3) + ")"
+        : "rgba(246,242,233," + alpha.toFixed(3) + ")";
+      starCtx.arc(st.x, st.y, st.r, 0, Math.PI * 2);
+      starCtx.fill();
+      if(st.r > 1.25 && tw > 0.9){
+        starCtx.beginPath();
+        starCtx.fillStyle = st.gold
+          ? "rgba(240,222,180," + (alpha * 0.16).toFixed(3) + ")"
+          : "rgba(246,242,233," + (alpha * 0.14).toFixed(3) + ")";
+        starCtx.arc(st.x, st.y, st.r * 3.2, 0, Math.PI * 2);
+        starCtx.fill();
+      }
+    }
+
+    /* 가끔 한 줄기 흐르는 별 */
+    if(!reduceMotion){
+      if(!starStreak && t > starNextStreak){
+        starStreak = {
+          x: starW * (0.18 + Math.random() * 0.6),
+          y: starH * (0.06 + Math.random() * 0.28),
+          len: 46 + Math.random() * 58,
+          life: 0, dur: 1.5
+        };
+      }
+      if(starStreak){
+        starStreak.life += 1 / 60;
+        var p = starStreak.life / starStreak.dur;
+        if(p >= 1){ starStreak = null; starNextStreak = t + 6 + Math.random() * 6; }
+        else{
+          var fade = Math.sin(Math.PI * p);
+          var x0 = starStreak.x + p * 34, y0 = starStreak.y + p * 16;
+          var grad = starCtx.createLinearGradient(x0 - starStreak.len * 0.7, y0 - starStreak.len * 0.33, x0, y0);
+          grad.addColorStop(0, "rgba(231,210,161,0)");
+          grad.addColorStop(0.7, "rgba(240,226,190," + (0.22 * fade).toFixed(3) + ")");
+          grad.addColorStop(1, "rgba(255,252,244," + (0.5 * fade).toFixed(3) + ")");
+          starCtx.strokeStyle = grad;
+          starCtx.lineWidth = 1.1;
+          starCtx.beginPath();
+          starCtx.moveTo(x0 - starStreak.len * 0.7, y0 - starStreak.len * 0.33);
+          starCtx.lineTo(x0, y0);
+          starCtx.stroke();
+        }
+      }
+    }
+
+    if(starOn) starRAF = requestAnimationFrame(drawStars);
+  }
+
+  var starOn = false;
+  function setStars(on){
+    starOn = on;
+    if(on){
+      if(!starRAF) starRAF = requestAnimationFrame(drawStars);
+    } else if(starRAF){
+      cancelAnimationFrame(starRAF);
+      starRAF = 0;
+    }
+  }
+
+  function initStars(){
+    if(!starCanvas) return;
+    starCtx = starCanvas.getContext("2d");
+    if(!starCtx) return;
+    resizeStars();
+    window.addEventListener("resize", function(){ resizeStars(); });
+    window.addEventListener("orientationchange", function(){ setTimeout(resizeStars, 220); });
+    starNextStreak = 2.5;
+    setStars(true);
+  }
+
+  /* ================= sound ================= */
+  var AC = null, lastChime = 0;
+
+  function audioCtx(){
+    var C = window.AudioContext || window.webkitAudioContext;
+    if(!C) return null;
+    if(!AC){
+      try { AC = new C(); } catch(e){ AC = null; return null; }
+    }
+    if(AC.state === "suspended"){ AC.resume().catch(function(){}); }
+    return AC;
+  }
+
+  /* 맑은 유리 잔을 짧게 건드린 소리 */
+  function chime(){
+    var ac = audioCtx();
+    if(!ac) return;
+    var now = performance.now();
+    if(now - lastChime < 70) return;
+    lastChime = now;
+
+    var t = ac.currentTime + 0.004;
+    var master = ac.createGain();
+    master.gain.setValueAtTime(0.0001, t);
+    master.gain.exponentialRampToValueAtTime(0.05, t + 0.007);
+    master.gain.exponentialRampToValueAtTime(0.0001, t + 0.19);
+
+    var lp = ac.createBiquadFilter();
+    lp.type = "lowpass";
+    lp.frequency.setValueAtTime(4600, t);
+    lp.Q.value = 0.5;
+
+    master.connect(lp);
+    lp.connect(ac.destination);
+
+    [[1174.66, 1], [1760.0, 0.38], [2637.0, 0.16]].forEach(function(p){
+      var o = ac.createOscillator();
+      o.type = "sine";
+      o.frequency.setValueAtTime(p[0], t);
+      var g = ac.createGain();
+      g.gain.value = p[1];
+      o.connect(g);
+      g.connect(master);
+      o.start(t);
+      o.stop(t + 0.21);
+    });
+  }
+
+  function bindChime(){
+    var first = true;
+    document.addEventListener("pointerdown", function(e){
+      audioCtx();  /* 첫 터치에서 AudioContext를 깨운다 */
+      if(first){ first = false; }
+      var el = e.target && e.target.closest ? e.target.closest("button, a") : null;
+      if(el && !el.disabled) chime();
+    }, { passive:true });
+
+    /* pointer 이벤트가 없는 옛 브라우저용 */
+    if(!("PointerEvent" in window)){
+      document.addEventListener("touchstart", function(e){
+        audioCtx();
+        var el = e.target && e.target.closest ? e.target.closest("button, a") : null;
+        if(el && !el.disabled) chime();
+      }, { passive:true });
+    }
+  }
+
   /* ================= boot ================= */
+  $("sheet-back").addEventListener("click", closeSheet);
+  $("sheet-close").addEventListener("click", closeSheet);
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeSheet(); });
+
+  initStars();
+  bindChime();
+  $("btn-share-intro").addEventListener("click", shareIntro);
+
   renderGate();
 
   if("serviceWorker" in navigator && location.protocol.indexOf("http") === 0){
