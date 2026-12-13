@@ -1,4 +1,4 @@
-const CACHE = 'ai-major-shield-v5';
+const CACHE = 'ai-major-shield-v6';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.svg', './icon-192.png'];
 
 self.addEventListener('install', (e) => {

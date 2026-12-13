@@ -1,6 +1,6 @@
-# 전공·진로 AI 방어력 테스트 — ai-major-shield
+# AI 방어력 테스트 — ai-major-shield
 
-바다정원 블로그(https://m.blog.naver.com/sileolee) 유입용 독립 웹앱.
+바다정원 블로그(https://m.blog.naver.com/sileolee) 유입용 독립 웹앱. 학생·학부모·직장인·전문가 모두 쓸 수 있도록 범위를 넓혔고, 앱 이름은 `AI 방어력 테스트`다.
 단일 HTML 파일, 외부 라이브러리·폰트 의존 없음.
 
 - 공개 주소: https://haroxlee-png.github.io/ai-major-shield/
@@ -11,7 +11,7 @@
 ```
 index.html      앱 본체 (인트로 · 9단계 · 결과 진단서)
 manifest.json   PWA 매니페스트
-sw.js           오프라인 캐시 (ai-major-shield-v5)
+sw.js           오프라인 캐시 (ai-major-shield-v6)
 icon.svg        벡터 아이콘
 icon-192.png    홈 화면 아이콘 (192)
 icon-512.png    홈 화면 아이콘 (512, maskable)
@@ -59,7 +59,9 @@ og-cover.png    카카오톡·SNS 공유 미리보기 이미지 (1200x630)
 ## 수정 시
 
 - 색·타이포는 `:root` 토큰만 바꾸면 된다.
-- 상황·문항·문구는 `PERSONAS` 배열 하나에서 수정한다(`labels` 9 · `diag` 9 · `rx` 9 · `weak` 3 · `band` 3 · `questions` 8).
+- 상황·문항·문구는 `PERSONAS` 배열 하나에서 수정한다(`labels` 9 · `diag` 9 · `rx` 9 · `weak` 3 · `band` 3 · `verdict` 6 · `detail` 6 · `scale` 6 · `questions` 8).
+- 등급 문구는 상황별로 완전히 분리되어 있다. `verdict`(헤드라인 h + 한 줄 서브 c), `detail`(시트 안 상세 이유), `scale`(등급 구간표 한 줄). 공통 문구를 다시 쓰면 학생에게 연봉·협상력 같은 다른 직업 언어가 다시 새어 나간다.
+- 첫 화면에는 짧은 헤드라인과 한 줄 서브만 놀고, 긴 설명은 `진단 기준 · 맞춤 처방 자세히 보기` 시트로만 내려간다.
 - 용어 원칙: 번역투·외래어·은어를 쓰지 않고 일반 국민이 한 번에 알아듣는 표준 한국어를 쓴다.
   (`대체 위험도`, `핵심 역량`, `데이터 이해력`, `문제 해결력`, `비판적 판단력`, `연구보고서` 등)
 - 고친 뒤 확인: 인트로 무스크롤(`introScrollH === innerHeight`), 결과 첫 화면 1.1화면 이내, 가로 넘침 0, 콘솔 오류 0.
