@@ -9,7 +9,7 @@
 <meta property="og:site_name" content="바다정원">
 <meta property="og:title" content="AI 방어력 테스트 · 내 자리는 얼마나 버티는가">
 <meta property="og:description" content="학생·학부모 · 대학생·취준생 · 직장인·실무자 · 전문직·사업가 — 내 상황을 고르면 8문항으로 등급이 나옵니다.">
-<meta property="og:image" content="https://haroxlee-png.github.io/ai-major-shield/og-cover.png?v=8">
+<meta property="og:image" content="https://haroxlee-png.github.io/ai-major-shield/share-cover.png">
 <meta property="og:url" content="https://haroxlee-png.github.io/ai-major-shield/">
 <meta name="twitter:card" content="summary_large_image">
 <title>AI 방어력 테스트 · 내 자리는 얼마나 버티는가 | 바다정원</title>
@@ -557,8 +557,8 @@
   /* ---------- share ---------- */
   function shareUrl(){
     var h = location.hostname;
-    if(location.protocol === "file:" || h === "localhost" || h === "127.0.0.1" || h === "") return "https://haroxlee-png.github.io/ai-major-shield/";
-    return location.origin + location.pathname;
+    if(location.protocol === "file:" || h === "localhost" || h === "127.0.0.1" || h === "") return "https://haroxlee-png.github.io/ai-major-shield/?start=1";
+    return location.origin + location.pathname + "?start=1";
   }
   function copy(t){
     var done = function(){ toast("링크와 문구를 복사했습니다. 붙여넣기 하세요."); };
