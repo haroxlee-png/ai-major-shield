@@ -7,12 +7,12 @@
 <meta name="description" content="댈러스 연방준비은행과 한국경제인협회 데이터로 진단하는 전공별 AI 방어력 리포트">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="바다정원">
-<meta property="og:title" content="우리 아이 전공 AI 방어력 테스트">
+<meta property="og:title" content="전공·커리어 AI 방어력 테스트">
 <meta property="og:description" content="전공의 AI 노출도와 3대 역량으로 진단하는 1분 리포트. 댈러스 연은 WP2642 · 한국경제인협회 조사 기반">
 <meta property="og:image" content="https://haroxlee-png.github.io/ai-major-shield/og-cover.png">
 <meta property="og:url" content="https://haroxlee-png.github.io/ai-major-shield/">
 <meta name="twitter:card" content="summary_large_image">
-<title>우리 아이 전공 AI 방어력 테스트 | 바다정원</title>
+<title>전공·커리어 AI 방어력 테스트 | 바다정원</title>
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" type="image/svg+xml" href="./icon.svg">
 <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
@@ -423,7 +423,7 @@
       </div>
 
       <p class="kicker">Major × Generative AI</p>
-      <h1 class="title">우리 아이 전공<br><em>AI 방어력</em> 테스트</h1>
+      <h1 class="title">내 전공 · 커리어<br><em>AI 방어력</em> 테스트</h1>
       <p class="lede">댈러스 연방준비은행과 한국경제인협회 데이터로, 그 전공이 AI 앞에서 얼마나 버티는지 진단합니다.</p>
 
       <div class="statline">
@@ -601,7 +601,7 @@
         { t:"숫자가 깔끔하다. 그대로 인용한다", w:{d:0,p:1,c:0} },
         { t:"분모와 표본, 측정 대상을 먼저 확인한다", w:{d:3,p:1,c:2} },
         { t:"다른 자료와 교차해 방향이 같은지 본다", w:{d:2,p:1,c:3} },
-        { t:"우리 아이 일이니 체감으로 판단한다", w:{d:0,p:2,c:1} }
+        { t:"내 일과 연결되는 체감으로 판단한다", w:{d:0,p:2,c:1} }
       ]
     },
     {
@@ -661,7 +661,7 @@
 
     if(state.step === 0){
       $("q-kicker").textContent = "Step 01 · 전공 계열";
-      $("q-title").textContent = "아이의 전공과 가장 가까운 계열은?";
+      $("q-title").textContent = "전공이나 현재 직무와 가장 가까운 계열은?";
       $("q-sub").textContent = "학부 기준으로 고르십시오. 결과는 계열별로 달라집니다.";
       opts.classList.add("grid");
       MAJORS.forEach(function(m, i){
@@ -923,12 +923,12 @@
   }
 
   function share(r, rc){
-    var text = "우리 아이 전공 AI 방어력 테스트\n"
+    var text = "전공·커리어 AI 방어력 테스트\n"
       + r.major.name + " · 종합 " + r.score + "점 " + grade(r.score).g + "등급 (진단코드 " + rc + ")\n"
       + "댈러스 연은 · 한국경제인협회 데이터 기반 진단";
     var url = shareUrl();
     if(navigator.share){
-      navigator.share({ title:"우리 아이 전공 AI 방어력 테스트", text:text, url:url })
+      navigator.share({ title:"전공·커리어 AI 방어력 테스트", text:text, url:url })
         .catch(function(err){
           if(err && err.name === "AbortError") return;
           copy(text + "\n" + url);

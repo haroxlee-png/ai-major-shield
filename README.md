@@ -1,4 +1,4 @@
-# 우리 아이 전공 AI 방어력 테스트 — ai-major-shield
+# 전공·커리어 AI 방어력 테스트 — ai-major-shield
 
 바다정원 블로그(https://m.blog.naver.com/sileolee) 유입용 독립 웹앱.
 단일 HTML 파일, 외부 라이브러리·폰트 의존 없음.
